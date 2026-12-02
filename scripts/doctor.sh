@@ -37,7 +37,7 @@ if [ "$HOME" != "$REAL_HOME" ] && [ -d "$HOME/.gemini/config/skills" ]; then
 fi
 
 echo ""
-echo "=== Companions & 8 Executive Playbooks ==="
+echo "=== Companions, 10 Playbooks & 6 Executive Templates ==="
 for rel in \
   "recommender/SKILL.md" \
   "recommender/catalog.json" \
@@ -50,6 +50,15 @@ for rel in \
   "ceo-os-playbooks/b2b-sales-revenue-ops.md" \
   "ceo-os-playbooks/cfo-unit-economics-fundraising.md" \
   "ceo-os-playbooks/ceo-management-okr-sop.md" \
+  "ceo-os-playbooks/aso-app-mobile-growth.md" \
+  "ceo-os-playbooks/agency-affiliate-community.md" \
+  "executive-templates/INDEX.md" \
+  "executive-templates/weekly-l10-ceo-review.md" \
+  "executive-templates/quarterly-okr-cascade.md" \
+  "executive-templates/role-hiring-scorecard.md" \
+  "executive-templates/koc-influencer-brief-vn.md" \
+  "executive-templates/ad-creative-test-matrix.md" \
+  "executive-templates/monthly-investor-update.md" \
   "vn-market-playbook/SKILL.md" \
   "c-suite-boardroom/SKILL.md" \
   "social-hook-calendar-kit/SKILL.md" \
@@ -85,8 +94,11 @@ else
 fi
 
 echo ""
-echo "=== Recommender Self-Test ==="
-if node "$REPO_DIR/scripts/recommend.mjs" --self-test; then
+echo "=== Recommender, Calc, Context & Sprint Self-Tests ==="
+if node "$REPO_DIR/scripts/recommend.mjs" --self-test && \
+   node "$REPO_DIR/scripts/calc.mjs" --self-test && \
+   node "$REPO_DIR/scripts/context.mjs" --self-test && \
+   node "$REPO_DIR/scripts/sprint.mjs" --self-test; then
   :
 else
   ERRORS=$((ERRORS + 1))

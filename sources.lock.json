@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T12:40:50.740Z",
+  "updatedAt": "2026-12-02T14:46:54.013Z",
   "engines": {
+    "affiliate-growth": {
+      "type": "git",
+      "repo": "https://github.com/Affitor/affiliate-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "f4cb063a0ee83b1b9e5167e396ab46cc9123dadc",
+      "commitDate": "2026-10-19T19:33:02Z",
+      "fileCount": 114
+    },
+    "agency-ops-hub": {
+      "type": "git",
+      "repo": "https://github.com/zubair-trabzada/ai-agency-claude.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "172a6c23f6a03b0241a99545755bf44486d0ab07",
+      "commitDate": "2026-04-07T18:54:03-07:00",
+      "fileCount": 10
+    },
     "ai-marketing-suite": {
       "type": "git",
       "repo": "https://github.com/zubair-trabzada/ai-marketing-claude.git",
@@ -31,6 +51,26 @@
       "sha": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
       "commitDate": "2026-11-30T06:14:50+01:00",
       "fileCount": 270
+    },
+    "alpha-biz-research": {
+      "type": "git",
+      "repo": "https://github.com/Ericyoung-183/alpha-insights.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "30c1e874f1de74bdcd488f1158c03c92c808be55",
+      "commitDate": "2026-06-29T11:55:51+08:00",
+      "fileCount": 34
+    },
+    "aso-app-growth": {
+      "type": "git",
+      "repo": "https://github.com/appeeky/aso-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+      "commitDate": "2026-12-01T20:00:43+03:00",
+      "fileCount": 41
     },
     "autodecision": {
       "type": "git",
@@ -72,6 +112,16 @@
       "commitDate": "2026-12-01T04:24:55+02:00",
       "fileCount": 175
     },
+    "ecom-visual-copy": {
+      "type": "git",
+      "repo": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "7fd4abaa5a280dddf414ccc1372d886bef702cba",
+      "commitDate": "2026-10-30T11:59:50+08:00",
+      "fileCount": 7
+    },
     "founder-board": {
       "type": "git",
       "repo": "https://github.com/Jakeschincariol/founder-skill.git",
@@ -100,6 +150,26 @@
       "branch": "main",
       "sha": "f19ce3e052a261f12f1f1604062d809231b26608",
       "commitDate": "2026-11-30T19:27:23Z",
+      "fileCount": 21
+    },
+    "gtm-engineering": {
+      "type": "git",
+      "repo": "https://github.com/getaero-io/gtm-eng-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "2e3730d753adf064fd5d8f3a10e3ba779db5df30",
+      "commitDate": "2026-12-02T02:29:29Z",
+      "fileCount": 365
+    },
+    "guerrilla-growth": {
+      "type": "git",
+      "repo": "https://github.com/acogood/diffmode_free.git",
+      "license": "Apache-2.0",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "c175a4d92af710fc8270f200b3386fadc76c555e",
+      "commitDate": "2026-08-10T21:32:52+02:00",
       "fileCount": 21
     },
     "marketingskills": {
@@ -171,6 +241,16 @@
       "sha": "4ef06ff9aa8bf5b6d065da9547e486991acab54d",
       "commitDate": "2026-11-05T10:22:33+07:00",
       "fileCount": 226
+    },
+    "youtube-growth": {
+      "type": "git",
+      "repo": "https://github.com/adityaarsharma/youtube-marketing-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "e9136cb39379a82801ee5ae542ff53a1d1109bd2",
+      "commitDate": "2026-10-10T08:42:33+05:30",
+      "fileCount": 41
     }
   },
   "trackedRuntimes": {

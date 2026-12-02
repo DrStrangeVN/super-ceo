@@ -105,7 +105,7 @@ fi
 
 BIN_DIR="$REAL_HOME/.local/bin"
 mkdir -p "$BIN_DIR"
-rm -f "$BIN_DIR/super-ceo-doctor" "$BIN_DIR/super-ceo-update" "$BIN_DIR/super-ceo-sync" "$BIN_DIR/super-ceo-recommend"
+rm -f "$BIN_DIR/super-ceo-doctor" "$BIN_DIR/super-ceo-update" "$BIN_DIR/super-ceo-sync" "$BIN_DIR/super-ceo-recommend" "$BIN_DIR/super-ceo-calc" "$BIN_DIR/super-ceo-context" "$BIN_DIR/super-ceo-sprint"
 
 cat > "$BIN_DIR/super-ceo-doctor" <<EOF
 #!/usr/bin/env bash
@@ -127,11 +127,29 @@ cat > "$BIN_DIR/super-ceo-recommend" <<EOF
 exec node "$REPO_DIR/scripts/recommend.mjs" "\$@"
 EOF
 
+cat > "$BIN_DIR/super-ceo-calc" <<EOF
+#!/usr/bin/env bash
+exec node "$REPO_DIR/scripts/calc.mjs" "\$@"
+EOF
+
+cat > "$BIN_DIR/super-ceo-context" <<EOF
+#!/usr/bin/env bash
+exec node "$REPO_DIR/scripts/context.mjs" "\$@"
+EOF
+
+cat > "$BIN_DIR/super-ceo-sprint" <<EOF
+#!/usr/bin/env bash
+exec node "$REPO_DIR/scripts/sprint.mjs" "\$@"
+EOF
+
 chmod +x \
   "$BIN_DIR/super-ceo-doctor" \
   "$BIN_DIR/super-ceo-update" \
   "$BIN_DIR/super-ceo-sync" \
-  "$BIN_DIR/super-ceo-recommend"
+  "$BIN_DIR/super-ceo-recommend" \
+  "$BIN_DIR/super-ceo-calc" \
+  "$BIN_DIR/super-ceo-context" \
+  "$BIN_DIR/super-ceo-sprint"
 
 if [ "$HOME" != "$REAL_HOME" ] && [ -d "$HOME/.local/bin" ]; then
   if [ "$(cd "$HOME/.local/bin" && pwd -P)" != "$(cd "$BIN_DIR" && pwd -P)" ]; then
@@ -139,6 +157,9 @@ if [ "$HOME" != "$REAL_HOME" ] && [ -d "$HOME/.local/bin" ]; then
     ln -sfn "$BIN_DIR/super-ceo-update" "$HOME/.local/bin/super-ceo-update"
     ln -sfn "$BIN_DIR/super-ceo-sync" "$HOME/.local/bin/super-ceo-sync"
     ln -sfn "$BIN_DIR/super-ceo-recommend" "$HOME/.local/bin/super-ceo-recommend"
+    ln -sfn "$BIN_DIR/super-ceo-calc" "$HOME/.local/bin/super-ceo-calc"
+    ln -sfn "$BIN_DIR/super-ceo-context" "$HOME/.local/bin/super-ceo-context"
+    ln -sfn "$BIN_DIR/super-ceo-sprint" "$HOME/.local/bin/super-ceo-sprint"
   fi
 fi
 

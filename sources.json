@@ -217,6 +217,106 @@
       ],
       "generateIndex": true,
       "entrySkill": "INDEX.md"
+    },
+    "aso-app-growth": {
+      "type": "git",
+      "repo": "https://github.com/appeeky/aso-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["plugin/skills"],
+      "copies": [
+        { "from": "plugin/skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "affiliate-growth": {
+      "type": "git",
+      "repo": "https://github.com/Affitor/affiliate-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "ecom-visual-copy": {
+      "type": "git",
+      "repo": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["references", "docs"],
+      "copies": [
+        { "from": "SKILL.md", "to": "SKILL.md" },
+        { "from": "references", "to": "references" }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "youtube-growth": {
+      "type": "git",
+      "repo": "https://github.com/adityaarsharma/youtube-marketing-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills", "references"],
+      "copies": [
+        { "from": "skills", "to": "skills" },
+        { "from": "references", "to": "references" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "gtm-engineering": {
+      "type": "git",
+      "repo": "https://github.com/getaero-io/gtm-eng-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "guerrilla-growth": {
+      "type": "git",
+      "repo": "https://github.com/acogood/diffmode_free.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": ["plugin/skills"],
+      "copies": [
+        { "from": "plugin/skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "agency-ops-hub": {
+      "type": "git",
+      "repo": "https://github.com/zubair-trabzada/ai-agency-claude.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["agency", "skills"],
+      "copies": [
+        { "from": "agency", "to": "agency" },
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "alpha-biz-research": {
+      "type": "git",
+      "repo": "https://github.com/Ericyoung-183/alpha-insights.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["frameworks", "methodology", "references"],
+      "copies": [
+        { "from": "SKILL.md", "to": "SKILL.md" },
+        { "from": "frameworks", "to": "frameworks" },
+        { "from": "methodology", "to": "methodology" },
+        { "from": "references", "to": "references" }
+      ],
+      "entrySkill": "SKILL.md"
     }
   },
   "trackedRuntimes": {

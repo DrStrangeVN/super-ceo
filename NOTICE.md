@@ -23,6 +23,14 @@
 | `social-content-ops` | https://github.com/blacktwist/social-media-skills | MIT |
 | `social-ai-team` | https://github.com/stevenflanagan1/social-ai-team | Upstream Notice (`NOASSERTION`) |
 | `vn-business-marketing` | https://github.com/minhnv0807/ai-business-skills | MIT |
+| `aso-app-growth` | https://github.com/appeeky/aso-skills | MIT |
+| `affiliate-growth` | https://github.com/Affitor/affiliate-skills | MIT |
+| `ecom-visual-copy` | https://github.com/feichanggege/ecommerce-visual-copywriting-skill | MIT |
+| `youtube-growth` | https://github.com/adityaarsharma/youtube-marketing-skills | MIT |
+| `gtm-engineering` | https://github.com/getaero-io/gtm-eng-skills | MIT |
+| `guerrilla-growth` | https://github.com/acogood/diffmode_free | Apache-2.0 |
+| `agency-ops-hub` | https://github.com/zubair-trabzada/ai-agency-claude | MIT |
+| `alpha-biz-research` | https://github.com/Ericyoung-183/alpha-insights | MIT |
 
 ## Tracked Ecosystem Runtimes (`UPSTREAM-WATCH.md`)
 

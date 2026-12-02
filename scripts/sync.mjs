@@ -434,6 +434,7 @@ function validateRepo(manifest) {
     "recommender/SKILL.md",
     "recommender/catalog.json",
     "ceo-os-playbooks/INDEX.md",
+    "executive-templates/INDEX.md",
     "vn-market-playbook/SKILL.md",
     "c-suite-boardroom/SKILL.md",
     "social-hook-calendar-kit/SKILL.md",
@@ -454,10 +455,25 @@ function validateRepo(manifest) {
     "b2b-sales-revenue-ops.md",
     "cfo-unit-economics-fundraising.md",
     "ceo-management-okr-sop.md",
+    "aso-app-mobile-growth.md",
+    "agency-affiliate-community.md",
   ];
   for (const s of playbooks) {
     const p = path.join(skillRoot, "companions/ceo-os-playbooks", s);
     if (!fs.existsSync(p)) errors.push(`Missing playbook: companions/ceo-os-playbooks/${s}`);
+  }
+
+  const execTemplates = [
+    "weekly-l10-ceo-review.md",
+    "quarterly-okr-cascade.md",
+    "role-hiring-scorecard.md",
+    "koc-influencer-brief-vn.md",
+    "ad-creative-test-matrix.md",
+    "monthly-investor-update.md",
+  ];
+  for (const t of execTemplates) {
+    const p = path.join(skillRoot, "companions/executive-templates", t);
+    if (!fs.existsSync(p)) errors.push(`Missing executive template: companions/executive-templates/${t}`);
   }
 
   const catalogPath = path.join(skillRoot, "companions/recommender/catalog.json");
@@ -530,7 +546,7 @@ function validateRepo(manifest) {
     }
   }
 
-  for (const js of ["sync.mjs", "recommend.mjs"]) {
+  for (const js of ["sync.mjs", "recommend.mjs", "calc.mjs", "context.mjs", "sprint.mjs"]) {
     const p = path.join(ROOT, "scripts", js);
     if (!fs.existsSync(p)) {
       errors.push(`Missing script: scripts/${js}`);
@@ -550,7 +566,7 @@ function validateRepo(manifest) {
   }
   const count = Object.keys(manifest.engines).length;
   console.log(
-    `Validation passed: core SKILL.md, overrides, 7 companions, 8 playbooks, recommender catalog, lockfile, and all ${count} engines verified.`
+    `Validation passed: core SKILL.md, overrides, 8 companions, 10 playbooks, 6 executive templates, recommender catalog, lockfile, and all ${count} engines verified.`
   );
 }
 

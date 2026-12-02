@@ -13,7 +13,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Validate super-ceo structure, companions, playbooks, and recommender
+      - name: Validate super-ceo structure, companions, playbooks, templates, and CLIs
         run: |
           node scripts/sync.mjs --validate
           node scripts/recommend.mjs --self-test
+          node scripts/calc.mjs --self-test
+          node scripts/context.mjs --self-test
+          node scripts/sprint.mjs --self-test

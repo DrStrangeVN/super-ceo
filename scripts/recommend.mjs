@@ -222,6 +222,12 @@ function runSelfTest(catalog) {
     { query: "soi bài outlier và comment mining đối thủ trên tiktok", expect: "social-intelligence-outliers" },
     { query: "triển khai bán hàng tiktok shop shopee và zalo oa seeding KOC", expect: "vn-sme-ecommerce-social" },
     { query: "xây thương hiệu cá nhân founder và phát triển kênh youtube", expect: "founder-personal-brand-youtube" },
+    { query: "tối ưu ASO App Store cho app macOS và tăng tỷ lệ trả phí paywall", expect: "aso-app-store-growth" },
+    { query: "xây dựng chương trình affiliate tiếp thị liên kết hoa hồng cho CTV", expect: "affiliate-partner-growth" },
+    { query: "tối ưu trang chi tiết sản phẩm ecommerce visual copy ảnh mô tả", expect: "ecom-detail-page-visual-copy" },
+    { query: "phát triển kênh youtube tăng CTR thumbnail và giữ chân người xem", expect: "youtube-channel-growth" },
+    { query: "xây tập khách hàng TAM và waterfall enrichment signal gtm engineering", expect: "gtm-engineering-enrichment" },
+    { query: "chiến thuật growth du kích chi phí thấp và vận hành agency retainer", expect: "guerrilla-growth-agency-ops" },
   ];
 
   for (const p of probes) {
