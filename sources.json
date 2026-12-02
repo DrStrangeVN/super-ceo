@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "enginesDir": "skills/super-ceo/engines",
+  "lockFile": "sources.lock.json",
+  "watchFile": "UPSTREAM-WATCH.md",
+  "engines": {
+    "alireza-c-suite": {
+      "type": "git",
+      "repo": "https://github.com/alirezarezvani/claude-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "c-level-advisor/skills",
+        "business-growth/skills",
+        "commercial/skills"
+      ],
+      "copies": [
+        { "from": "c-level-advisor/skills", "to": "c-level" },
+        { "from": "business-growth/skills", "to": "business-growth" },
+        { "from": "commercial/skills", "to": "commercial" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "founder-board": {
+      "type": "git",
+      "repo": "https://github.com/Jakeschincariol/founder-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "ceo-operating-os": {
+      "type": "git",
+      "repo": "https://github.com/TheCraigHewitt/skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["ceo", "sales", "youtube"],
+      "copies": [
+        { "from": "ceo", "to": "ceo" },
+        { "from": "sales", "to": "sales" },
+        { "from": "youtube", "to": "youtube" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "autodecision": {
+      "type": "git",
+      "repo": "https://github.com/harshilmathur/autodecision.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [".claude/skills/autodecision"],
+      "copies": [
+        { "from": ".claude/skills/autodecision", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "founder-gtm": {
+      "type": "git",
+      "repo": "https://github.com/emotixco/claude-skills-founder.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "vc-fundraising": {
+      "type": "git",
+      "repo": "https://github.com/tjboudreaux/cc-skills-vc-fundraising.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "product-manager-pro": {
+      "type": "git",
+      "repo": "https://github.com/deanpeters/Product-Manager-Skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "gtm-cofounder": {
+      "type": "git",
+      "repo": "https://github.com/AIDevGTM/gtm-cofounder.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "ai-sales-team": {
+      "type": "git",
+      "repo": "https://github.com/zubair-trabzada/ai-sales-team-claude.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["sales", "skills"],
+      "copies": [
+        { "from": "sales", "to": "sales" },
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "marketingskills": {
+      "type": "git",
+      "repo": "https://github.com/coreyhaines31/marketingskills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "ai-marketing-suite": {
+      "type": "git",
+      "repo": "https://github.com/zubair-trabzada/ai-marketing-claude.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["market", "skills"],
+      "copies": [
+        { "from": "market", "to": "market" },
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "claude-seo": {
+      "type": "git",
+      "repo": "https://github.com/AgriciDaniel/claude-seo.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "claude-blog": {
+      "type": "git",
+      "repo": "https://github.com/AgriciDaniel/claude-blog.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "social-research": {
+      "type": "git",
+      "repo": "https://github.com/ScrapeCreators/social-media-research-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "social-content-ops": {
+      "type": "git",
+      "repo": "https://github.com/blacktwist/social-media-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "social-ai-team": {
+      "type": "git",
+      "repo": "https://github.com/stevenflanagan1/social-ai-team.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "vn-business-marketing": {
+      "type": "git",
+      "repo": "https://github.com/minhnv0807/ai-business-skills.git",
+      "branch": "master",
+      "license": "MIT",
+      "sparsePaths": ["skills/vi", "modules/personal-branding"],
+      "copies": [
+        { "from": "skills/vi", "to": "vi" },
+        { "from": "modules/personal-branding", "to": "personal-branding" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    }
+  },
+  "trackedRuntimes": {
+    "super-crawl": {
+      "repo": "https://github.com/DrStrangeVN/super-crawl.git",
+      "branch": "main",
+      "role": "Zero-login social research, competitor teardown & trend mining across 26 platforms"
+    },
+    "postiz-app": {
+      "repo": "https://github.com/gitroomhq/postiz-app.git",
+      "branch": "main",
+      "role": "Open-source social media scheduling, calendar & multi-channel publishing OS"
+    },
+    "twenty-crm": {
+      "repo": "https://github.com/twentyhq/twenty.git",
+      "branch": "main",
+      "role": "Open-source CRM & B2B pipeline architecture"
+    },
+    "n8n": {
+      "repo": "https://github.com/n8n-io/n8n.git",
+      "branch": "master",
+      "role": "Lead enrichment, CRM sync, Slack/Zalo alerts & marketing automation workflows"
+    },
+    "activepieces": {
+      "repo": "https://github.com/activepieces/activepieces.git",
+      "branch": "main",
+      "role": "No-code growth & operations workflow automation engine"
+    },
+    "posthog": {
+      "repo": "https://github.com/PostHog/posthog.git",
+      "branch": "master",
+      "role": "Product analytics, AARRR funnels, A/B experimentation & session replay"
+    },
+    "plausible": {
+      "repo": "https://github.com/plausible/analytics.git",
+      "branch": "master",
+      "role": "Privacy-first web attribution, UTM tracking & conversion analytics"
+    },
+    "listmonk": {
+      "repo": "https://github.com/knadh/listmonk.git",
+      "branch": "master",
+      "role": "High-throughput self-hosted newsletter & lifecycle email campaign manager"
+    },
+    "chatwoot": {
+      "repo": "https://github.com/chatwoot/chatwoot.git",
+      "branch": "develop",
+      "role": "Omnichannel customer support, live chat & CRM inbox"
+    },
+    "cal-com": {
+      "repo": "https://github.com/calcom/cal.com.git",
+      "branch": "main",
+      "role": "Inbound B2B demo scheduling & sales routing"
+    },
+    "metabase": {
+      "repo": "https://github.com/metabase/metabase.git",
+      "branch": "master",
+      "role": "Executive BI KPI dashboards, cohort retention & revenue reporting"
+    },
+    "mautic": {
+      "repo": "https://github.com/mautic/mautic.git",
+      "branch": "5.x",
+      "role": "Open-source marketing automation, lead scoring & email drip engine"
+    }
+  }
+}

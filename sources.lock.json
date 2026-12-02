@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02T12:40:50.740Z",
+  "engines": {
+    "ai-marketing-suite": {
+      "type": "git",
+      "repo": "https://github.com/zubair-trabzada/ai-marketing-claude.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "e5aa0ea4c5f30d8bc08771e8ea932463e76d3356",
+      "commitDate": "2026-03-01T17:18:36-08:00",
+      "fileCount": 16
+    },
+    "ai-sales-team": {
+      "type": "git",
+      "repo": "https://github.com/zubair-trabzada/ai-sales-team-claude.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "efef8b8a4ce8c93d8d6b4af9d1423db38f0de2ce",
+      "commitDate": "2026-03-26T19:55:20-07:00",
+      "fileCount": 15
+    },
+    "alireza-c-suite": {
+      "type": "git",
+      "repo": "https://github.com/alirezarezvani/claude-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
+      "commitDate": "2026-11-30T06:14:50+01:00",
+      "fileCount": 270
+    },
+    "autodecision": {
+      "type": "git",
+      "repo": "https://github.com/harshilmathur/autodecision.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "967678a25337255b2ff774960fb8f4f4b2e20338",
+      "commitDate": "2026-05-06T19:29:55+05:30",
+      "fileCount": 34
+    },
+    "ceo-operating-os": {
+      "type": "git",
+      "repo": "https://github.com/TheCraigHewitt/skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "fdbf39b61fbc8cb7cea67949bfb5e8fc567bbc51",
+      "commitDate": "2026-05-21T21:39:21-04:00",
+      "fileCount": 48
+    },
+    "claude-blog": {
+      "type": "git",
+      "repo": "https://github.com/AgriciDaniel/claude-blog.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "4f9c2cb8fd17f594e868d6c2ce0e8fb2c971f987",
+      "commitDate": "2026-11-03T02:13:05+02:00",
+      "fileCount": 167
+    },
+    "claude-seo": {
+      "type": "git",
+      "repo": "https://github.com/AgriciDaniel/claude-seo.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "b209a0976b2bf5b1363c537c2505a53c2680316f",
+      "commitDate": "2026-12-01T04:24:55+02:00",
+      "fileCount": 175
+    },
+    "founder-board": {
+      "type": "git",
+      "repo": "https://github.com/Jakeschincariol/founder-skill.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "commitDate": "2026-10-06T18:06:08-07:00",
+      "fileCount": 20
+    },
+    "founder-gtm": {
+      "type": "git",
+      "repo": "https://github.com/emotixco/claude-skills-founder.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "ea6864c05c2f4a3666b9d6c14c550b20f35a04c9",
+      "commitDate": "2026-11-03T11:46:57+04:00",
+      "fileCount": 15
+    },
+    "gtm-cofounder": {
+      "type": "git",
+      "repo": "https://github.com/AIDevGTM/gtm-cofounder.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "f19ce3e052a261f12f1f1604062d809231b26608",
+      "commitDate": "2026-11-30T19:27:23Z",
+      "fileCount": 21
+    },
+    "marketingskills": {
+      "type": "git",
+      "repo": "https://github.com/coreyhaines31/marketingskills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "commitDate": "2026-12-01T09:56:48-08:00",
+      "fileCount": 463
+    },
+    "product-manager-pro": {
+      "type": "git",
+      "repo": "https://github.com/deanpeters/Product-Manager-Skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+      "commitDate": "2026-11-13T10:18:23-05:00",
+      "fileCount": 299
+    },
+    "social-ai-team": {
+      "type": "git",
+      "repo": "https://github.com/stevenflanagan1/social-ai-team.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "01255e2df8a3316c066745a745c0bcc2bab4f1a6",
+      "commitDate": "2026-08-24T19:08:39+10:00",
+      "fileCount": 14
+    },
+    "social-content-ops": {
+      "type": "git",
+      "repo": "https://github.com/blacktwist/social-media-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "4f85b07069983b3b0b9bbe6519fed7017edcce81",
+      "commitDate": "2026-05-01T12:00:41+02:00",
+      "fileCount": 28
+    },
+    "social-research": {
+      "type": "git",
+      "repo": "https://github.com/ScrapeCreators/social-media-research-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+      "commitDate": "2026-08-26T12:26:01-05:00",
+      "fileCount": 14
+    },
+    "vc-fundraising": {
+      "type": "git",
+      "repo": "https://github.com/tjboudreaux/cc-skills-vc-fundraising.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "dc227c825356ef5aeab1fe7ce4928c2cd21becec",
+      "commitDate": "2026-03-06T14:26:50-08:00",
+      "fileCount": 3
+    },
+    "vn-business-marketing": {
+      "type": "git",
+      "repo": "https://github.com/minhnv0807/ai-business-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "4ef06ff9aa8bf5b6d065da9547e486991acab54d",
+      "commitDate": "2026-11-05T10:22:33+07:00",
+      "fileCount": 226
+    }
+  },
+  "trackedRuntimes": {
+    "activepieces": {
+      "repo": "https://github.com/activepieces/activepieces.git",
+      "branch": "main",
+      "role": "No-code growth & operations workflow automation engine",
+      "sha": "3dfcd5a9e8835b9fc138e788801c4d96732a3eec"
+    },
+    "cal-com": {
+      "repo": "https://github.com/calcom/cal.com.git",
+      "branch": "main",
+      "role": "Inbound B2B demo scheduling & sales routing",
+      "sha": "ae027bb70e694e2d2c44569f398d6cbcee0389b1"
+    },
+    "chatwoot": {
+      "repo": "https://github.com/chatwoot/chatwoot.git",
+      "branch": "develop",
+      "role": "Omnichannel customer support, live chat & CRM inbox",
+      "sha": "19fbc1ffc1d801029f09d33496f53d44cc0c7572"
+    },
+    "listmonk": {
+      "repo": "https://github.com/knadh/listmonk.git",
+      "branch": "master",
+      "role": "High-throughput self-hosted newsletter & lifecycle email campaign manager",
+      "sha": "14035ecb4d7381cfe8c02338d284e1c8f86fcde2"
+    },
+    "mautic": {
+      "repo": "https://github.com/mautic/mautic.git",
+      "branch": "5.x",
+      "role": "Open-source marketing automation, lead scoring & email drip engine",
+      "sha": "8e40e8059dedb6dfaa91564f20853bef0479de7a"
+    },
+    "metabase": {
+      "repo": "https://github.com/metabase/metabase.git",
+      "branch": "master",
+      "role": "Executive BI KPI dashboards, cohort retention & revenue reporting",
+      "sha": "333c8e72189c552e0bd61da1665270959bfaab68"
+    },
+    "n8n": {
+      "repo": "https://github.com/n8n-io/n8n.git",
+      "branch": "master",
+      "role": "Lead enrichment, CRM sync, Slack/Zalo alerts & marketing automation workflows",
+      "sha": "df5f344de942443a27894c30bb4c5ce2785bae9e"
+    },
+    "plausible": {
+      "repo": "https://github.com/plausible/analytics.git",
+      "branch": "master",
+      "role": "Privacy-first web attribution, UTM tracking & conversion analytics",
+      "sha": "b98f301e3098edd9983196a57be1de806cdaee81"
+    },
+    "posthog": {
+      "repo": "https://github.com/PostHog/posthog.git",
+      "branch": "master",
+      "role": "Product analytics, AARRR funnels, A/B experimentation & session replay",
+      "sha": "5ac01b526883c9d7e91255c29509d25509b73092"
+    },
+    "postiz-app": {
+      "repo": "https://github.com/gitroomhq/postiz-app.git",
+      "branch": "main",
+      "role": "Open-source social media scheduling, calendar & multi-channel publishing OS",
+      "sha": "55e3baa09559e128274357db5310feb42d3f6e52"
+    },
+    "super-crawl": {
+      "repo": "https://github.com/DrStrangeVN/super-crawl.git",
+      "branch": "main",
+      "role": "Zero-login social research, competitor teardown & trend mining across 26 platforms",
+      "sha": "942425d41888ddefd1d5f13ff1d06b77e47460ca"
+    },
+    "twenty-crm": {
+      "repo": "https://github.com/twentyhq/twenty.git",
+      "branch": "main",
+      "role": "Open-source CRM & B2B pipeline architecture",
+      "sha": "ae911f00233b385e66edd3314a8cc92bbb5411a7"
+    }
+  }
+}

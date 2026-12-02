@@ -1,0 +1,22 @@
+# founder-gtm — Skill Index
+
+Upstream: https://github.com/emotixco/claude-skills-founder.git
+
+Read **only** the specific `SKILL.md` needed for the current task.
+
+| Skill | Entry | Purpose |
+|---|---|---|
+| `competitor-matrix` | [skills/competitor-matrix/SKILL.md](skills/competitor-matrix/SKILL.md) | Research 5-8 real competitors and build a sourced feature comparison matrix, positioning gaps, threat ranking, and a niche to own. Use when a founder asks who else is in their market or how to position against competitor |
+| `email-sequence` | [skills/email-sequence/SKILL.md](skills/email-sequence/SKILL.md) | Write a 5-7 email onboarding or re-engagement sequence with subject lines, A/B variants, send timing, and complete copy under 150 words per email. Use when a founder needs lifecycle emails for a product. |
+| `fundraise-prep` | [skills/fundraise-prep/SKILL.md](skills/fundraise-prep/SKILL.md) | Assess whether a startup is ready to raise, size the round and pick the instrument, build a 50-investor target list framework, and plan a 12-week raise. Use when a founder is thinking about raising a pre-seed, seed, or S |
+| `go-to-market` | [skills/go-to-market/SKILL.md](skills/go-to-market/SKILL.md) | Plan a product launch from pre-launch audience building to a 90-day growth plan, with named communities, platform-specific launch tactics, channel rankings, and a budget for $0-$500 a month. Use when a founder is prepari |
+| `landing-page` | [skills/landing-page/SKILL.md](skills/landing-page/SKILL.md) | Write landing page copy section by section, from hero to final call to action, including FAQ and SEO metadata. Use when a founder needs copy for a new or existing landing page. |
+| `metrics-dashboard` | [skills/metrics-dashboard/SKILL.md](skills/metrics-dashboard/SKILL.md) | Pick the 5 metrics that matter at a startup's current stage, with definitions, targets, actions when below target, a minimal tracking setup, and a weekly review template. Use when a founder asks what to measure or how to |
+| `mvp-scope` | [skills/mvp-scope/SKILL.md](skills/mvp-scope/SKILL.md) | Cut a feature wishlist down to the smallest MVP that delivers value. Triages features into must, should, and won't have, defines the critical user flow, recommends a simple stack, and estimates solo build time. Use when  |
+| `persona-gen` | [skills/persona-gen/SKILL.md](skills/persona-gen/SKILL.md) | Create 3 distinct user personas with a day in the life, quotable pain points, current workarounds, buying behavior, and a priority matrix showing who to build for first. Use when a founder needs to decide or describe who |
+| `pitch-deck` | [skills/pitch-deck/SKILL.md](skills/pitch-deck/SKILL.md) | Outline a 12-slide investor pitch deck with a takeaway headline, content, visual, and speaker notes for every slide, plus appendix slides for Q&A. Use when a founder is preparing a deck for a raise, or asks for the conte |
+| `pricing-strategy` | [skills/pricing-strategy/SKILL.md](skills/pricing-strategy/SKILL.md) | Design pricing for a product. Compares 6 pricing models, proposes 3 tiers with real prices and limits, checks unit economics, anchors against sourced competitor prices, and plans launch vs. scale pricing. Use when a foun |
+| `product-brief` | [skills/product-brief/SKILL.md](skills/product-brief/SKILL.md) | Turn a one-sentence startup idea into a structured product brief with problem, audience, value proposition, 5-7 MVP features, 90-day metrics, risks, and a go-to-market snapshot. Use when a founder wants to write down wha |
+| `status` | [skills/status/SKILL.md](skills/status/SKILL.md) | Read the founder/ folder and show where the company stands in one screen: what each skill decided, how old it is, which facts are recorded, what is still open, and which skill to run next. Use when a founder asks where t |
+| `user-interviews` | [skills/user-interviews/SKILL.md](skills/user-interviews/SKILL.md) | Write a 25-minute customer discovery interview script that follows The Mom Test, with screening criteria, exact wording, red flags, and a framework for analyzing 5-8 interviews. Use when a founder wants to talk to potent |
+| `validate-idea` | [skills/validate-idea/SKILL.md](skills/validate-idea/SKILL.md) | Stress-test a startup idea before any code is written. Scores it on 7 dimensions, proposes 3 validation experiments under $200 each, and ends with a build, pivot, or kill verdict. Use when a founder asks whether an idea  |

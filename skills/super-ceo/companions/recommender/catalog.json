@@ -1,0 +1,869 @@
+{
+  "schemaVersion": 1,
+  "playbooks": {
+    "business-validation-offer": {
+      "name": "Business Validation, Offer & Pricing",
+      "ownerRole": "Founder / CEO",
+      "file": "companions/ceo-os-playbooks/business-validation-offer.md",
+      "summary": "Stress-test idea, define urgent ICP pain, engineer Grand Slam Offer & 3-tier margin-safe pricing."
+    },
+    "gtm-product-launch": {
+      "name": "Go-To-Market & Product Launch",
+      "ownerRole": "CEO / CPO / CMO",
+      "file": "companions/ceo-os-playbooks/gtm-product-launch.md",
+      "summary": "Positioning, battlecards, first 50/500 customers, 90-day GTM sequence & activation wedge."
+    },
+    "growth-marketing-funnel": {
+      "name": "Growth Marketing, Ads, CRO & Copy",
+      "ownerRole": "CMO / Growth Lead",
+      "file": "companions/ceo-os-playbooks/growth-marketing-funnel.md",
+      "summary": "AARRR funnel bottleneck fixes, Meta/TikTok/Google ads, landing page CRO, A/B testing & lifecycle email."
+    },
+    "social-media-engine": {
+      "name": "Multi-Channel Social Media Engine",
+      "ownerRole": "Social / Head of Content",
+      "file": "companions/ceo-os-playbooks/social-media-engine.md",
+      "summary": "30-day calendar across TikTok/FB/Threads/LinkedIn/X/YT Shorts, outlier research & 1->10 repurpose."
+    },
+    "seo-geo-content-machine": {
+      "name": "SEO, AI Search (GEO/AEO) & Editorial",
+      "ownerRole": "SEO / Content Lead",
+      "file": "companions/ceo-os-playbooks/seo-geo-content-machine.md",
+      "summary": "Technical SEO audit, schema, ChatGPT/Perplexity GEO citations, topic clusters & answer-first articles."
+    },
+    "b2b-sales-revenue-ops": {
+      "name": "B2B Sales, Outbound & RevOps",
+      "ownerRole": "CRO / Head of Sales",
+      "file": "companions/ceo-os-playbooks/b2b-sales-revenue-ops.md",
+      "summary": "ICP targeting, multi-touch email/LinkedIn/Zalo outbound, BANT/MEDDIC discovery, objections & deal desk."
+    },
+    "cfo-unit-economics-fundraising": {
+      "name": "CFO Finance, Unit Economics & Fundraising",
+      "ownerRole": "CFO / Founder",
+      "file": "companions/ceo-os-playbooks/cfo-unit-economics-fundraising.md",
+      "summary": "Contribution LTV:CAC, 18-month cashflow runway, burn controls & Seed/Series A investor narrative."
+    },
+    "ceo-management-okr-sop": {
+      "name": "CEO Operating OS, OKRs, Hiring & SOPs",
+      "ownerRole": "CEO / COO / CHRO",
+      "file": "companions/ceo-os-playbooks/ceo-management-okr-sop.md",
+      "summary": "Quarterly OKR cascade, weekly L10 scorecard, outcome hiring scorecards, delegation & RACI SOPs."
+    }
+  },
+  "archetypes": [
+    {
+      "id": "ceo-boardroom-decision",
+      "title": "Executive Boardroom, Hard Calls & Strategic Pre-Mortem",
+      "primaryPlaybook": "ceo-management-okr-sop",
+      "roles": ["ceo", "founder", "auto"],
+      "keywords": [
+        "hoi dong quan tri",
+        "boardroom",
+        "phan bien",
+        "quyet dinh kho",
+        "hard call",
+        "pre-mortem",
+        "autodecision",
+        "mo rong",
+        "pivot",
+        "chien luoc cong ty",
+        "war room",
+        "board meeting"
+      ],
+      "templateRefs": [
+        "companions/c-suite-boardroom/SKILL.md",
+        "companions/ceo-os-playbooks/ceo-management-okr-sop.md"
+      ],
+      "engineRefs": [
+        "engines/autodecision/SKILL.md",
+        "engines/founder-board/skills/founder-board/SKILL.md",
+        "engines/alireza-c-suite/c-level/ceo-advisor/SKILL.md"
+      ],
+      "sibHubs": ["super-office"],
+      "executionSteps": [
+        "Convene 5-seat C-Suite Boardroom (CEO, CFO, CMO, CRO, COO) + Adversarial Pre-Mortem",
+        "Output explicit GO / CONDITIONAL GO / NO-GO verdict with 14-day falsification test",
+        "Log decision criteria & quarterly triggers; generate Board Memo in super-office if needed"
+      ],
+      "rules": [
+        "Always take a clear side; ban neutral 'both options have merits' hedging.",
+        "Attach concrete cash and timeline kill-criteria to every strategic bet."
+      ]
+    },
+    {
+      "id": "okr-kpi-management-os",
+      "title": "Quarterly OKRs, Department KPIs & CEO Weekly Operating Cadence",
+      "primaryPlaybook": "ceo-management-okr-sop",
+      "roles": ["ceo", "coo", "auto"],
+      "keywords": [
+        "okr",
+        "kpi",
+        "quan tri",
+        "dieu hanh",
+        "weekly review",
+        "quarterly review",
+        "company os",
+        "scorecard",
+        "giao ban",
+        "bao cao tuan",
+        "van hanh"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/ceo-management-okr-sop.md",
+        "companions/kpi-metrics-bible/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/alireza-c-suite/c-level/company-os/SKILL.md",
+        "engines/alireza-c-suite/c-level/strategic-alignment/SKILL.md",
+        "engines/ceo-operating-os/ceo/weekly-review/SKILL.md"
+      ],
+      "sibHubs": ["super-office", "super-ui"],
+      "executionSteps": [
+        "Lock max 3 Company Objectives for the quarter with paired Guardrail Metrics",
+        "Cascade department KPIs + single DRI per metric + Weekly L10 Agenda",
+        "Render live KPI dashboard UI (super-ui) or Excel Scorecard (super-office)"
+      ],
+      "rules": [
+        "Never assign shared ownership to a KPI — every number needs one named DRI.",
+        "Pair every growth Key Result with a margin or quality guardrail."
+      ]
+    },
+    {
+      "id": "hr-hiring-org-sop",
+      "title": "Hiring Scorecards, Org Structure, Delegation & Company SOPs",
+      "primaryPlaybook": "ceo-management-okr-sop",
+      "roles": ["ceo", "coo", "auto"],
+      "keywords": [
+        "tuyen dung",
+        "hiring",
+        "nhan su",
+        "hr",
+        "chro",
+        "uy quyen",
+        "delegation",
+        "sop",
+        "quy trinh",
+        "co cau to chuc",
+        "org chart",
+        "1-on-1",
+        "van hoa"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/ceo-management-okr-sop.md"
+      ],
+      "engineRefs": [
+        "engines/ceo-operating-os/ceo/hiring/SKILL.md",
+        "engines/ceo-operating-os/ceo/delegation/SKILL.md",
+        "engines/alireza-c-suite/c-level/chro-advisor/SKILL.md"
+      ],
+      "sibHubs": ["super-office"],
+      "executionSteps": [
+        "Define 90-day / 1-year outcome Role Scorecard + Top 3 disqualifiers before posting JD",
+        "Draft delegation contract (Outcome + Guardrails + Check-in Cadence) & RACI matrix",
+        "Export Vietnamese labor contract & onboarding packet via super-office (vn-contracts)"
+      ],
+      "rules": [
+        "Write measurable outcomes before listing years-of-experience credentials.",
+        "Route Vietnamese employment agreements directly through super-office BLLĐ 2019 checks."
+      ]
+    },
+    {
+      "id": "business-idea-validation",
+      "title": "Business Idea Validation, ICP & Grand Slam Offer Design",
+      "primaryPlaybook": "business-validation-offer",
+      "roles": ["founder", "ceo", "auto"],
+      "keywords": [
+        "y tuong kinh doanh",
+        "validate",
+        "kiem chung",
+        "khoi nghiep",
+        "startup",
+        "offer",
+        "mo hinh kinh doanh",
+        "business model",
+        "icp",
+        "chan dung khach hang",
+        "san pham moi"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/business-validation-offer.md"
+      ],
+      "engineRefs": [
+        "engines/founder-board/skills/founder-offer/SKILL.md",
+        "engines/founder-board/skills/founder-consumer/SKILL.md",
+        "engines/founder-gtm/skills/validate-idea/SKILL.md"
+      ],
+      "sibHubs": ["super-crawl", "super-ui"],
+      "executionSteps": [
+        "Run live demand & complaint mining on target niche with super-crawl",
+        "Score Hormozi Value Equation & assemble irresistible Offer + Guarantee",
+        "Launch 48-hour smoke-test landing page (super-ui) before full build"
+      ],
+      "rules": [
+        "Demand evidence of customers already paying money or time for a messy workaround.",
+        "Separate [VERIFIED] demand proof from [ASSUMPTION] hypotheses."
+      ]
+    },
+    {
+      "id": "pricing-packaging-strategy",
+      "title": "Pricing Strategy, Tier Packaging & Margin Engineering",
+      "primaryPlaybook": "business-validation-offer",
+      "roles": ["cfo", "ceo", "cpo", "auto"],
+      "keywords": [
+        "dinh gia",
+        "pricing",
+        "bang gia",
+        "goi dich vu",
+        "tier",
+        "bien loi nhuan",
+        "margin",
+        "chiet khau",
+        "paywall"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/business-validation-offer.md",
+        "companions/kpi-metrics-bible/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/founder-board/skills/founder-pricing/SKILL.md",
+        "engines/alireza-c-suite/commercial/pricing-strategist/SKILL.md",
+        "engines/marketingskills/skills/pricing/SKILL.md"
+      ],
+      "sibHubs": ["super-ui", "super-office"],
+      "executionSteps": [
+        "Anchor pricing to customer ROI / cost-of-inaction, never pure cost-plus",
+        "Structure 3 tiers (Wedge / Flagship Margin Driver / VIP Anchor) + annual incentive",
+        "Model gross margin & sensitivity table in Excel via super-office"
+      ],
+      "rules": [
+        "Protect target gross margin (>=75% SaaS, >=55% Ecom, >=50% Agency).",
+        "Never lead with unconditioned permanent discounts — add bonus value instead."
+      ]
+    },
+    {
+      "id": "cfo-finance-unit-economics",
+      "title": "CFO Unit Economics (LTV:CAC), Cashflow & Financial Planning",
+      "primaryPlaybook": "cfo-unit-economics-fundraising",
+      "roles": ["cfo", "ceo", "auto"],
+      "keywords": [
+        "tai chinh",
+        "cfo",
+        "ltv",
+        "cac",
+        "dong tien",
+        "cashflow",
+        "runway",
+        "p&l",
+        "lo lai",
+        "hoa von",
+        "breakeven",
+        "burn rate",
+        "unit economics"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/cfo-unit-economics-fundraising.md",
+        "companions/kpi-metrics-bible/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/alireza-c-suite/c-level/cfo-advisor/SKILL.md",
+        "engines/founder-board/skills/founder-cfo/SKILL.md",
+        "engines/alireza-c-suite/commercial/commercial-forecaster/SKILL.md"
+      ],
+      "sibHubs": ["super-office"],
+      "executionSteps": [
+        "Calculate real Contribution Margin, Blended CAC, LTV:CAC & CAC Payback",
+        "Stress-test Base / Downside / Upside 18-month cashflow with explicit burn triggers",
+        "Build formula-driven .xlsx financial model & Board Financial Deck in super-office"
+      ],
+      "rules": [
+        "Compute LTV strictly on Gross Profit (never gross top-line revenue).",
+        "Include worst-case downside scenario with concrete cost-cut levers."
+      ]
+    },
+    {
+      "id": "vc-fundraising-pitch",
+      "title": "Fundraising Strategy, Investor Narrative & Pitch Deck",
+      "primaryPlaybook": "cfo-unit-economics-fundraising",
+      "roles": ["founder", "ceo", "cfo", "auto"],
+      "keywords": [
+        "goi von",
+        "fundraising",
+        "pitch deck",
+        "nha dau tu",
+        "investor",
+        "vc",
+        "seed",
+        "series a",
+        "data room"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/cfo-unit-economics-fundraising.md"
+      ],
+      "engineRefs": [
+        "engines/vc-fundraising/skills/fundraising-narrative/SKILL.md",
+        "engines/vc-fundraising/skills/investor-relations/SKILL.md",
+        "engines/founder-gtm/skills/pitch-deck/SKILL.md"
+      ],
+      "sibHubs": ["super-office", "super-visual"],
+      "executionSteps": [
+        "Sharpen Why Now + Unfair Moat + Traction proof narrative",
+        "Draft 10-12 slide storyline + top 10 VC diligence Q&A defenses",
+        "Render clean Apple Keynote / SCQA investor deck via super-office"
+      ],
+      "rules": [
+        "Every slide asserts 1 concrete claim backed by traction or bottom-up math.",
+        "Pair fundraising ask explicitly with 18-month value-inflection milestones."
+      ]
+    },
+    {
+      "id": "competitor-market-intel",
+      "title": "Competitive Intelligence, Battlecards & Live Market Scan",
+      "primaryPlaybook": "gtm-product-launch",
+      "roles": ["ceo", "cmo", "cpo", "auto"],
+      "keywords": [
+        "doi thu",
+        "competitor",
+        "nghien cuu thi truong",
+        "market research",
+        "phan tich doi thu",
+        "battlecard",
+        "market scan",
+        "swot"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/gtm-product-launch.md",
+        "companions/super-suite-orchestration/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/alireza-c-suite/c-level/competitive-intel/SKILL.md",
+        "engines/product-manager-pro/skills/battle-card-builder/SKILL.md",
+        "engines/marketingskills/skills/competitor-profiling/SKILL.md"
+      ],
+      "sibHubs": ["super-crawl", "super-rea"],
+      "executionSteps": [
+        "Pull live competitor landing pages, pricing & social ads via super-crawl",
+        "Map feature/pricing/positioning gaps + win-loss battlecard for Sales & Marketing",
+        "Deliver concrete wedge where competitor structurally cannot follow fast"
+      ],
+      "rules": [
+        "Always inspect live competitor URLs/profiles via super-crawl before comparing.",
+        "Frame findings into actionable Sales objections and SEO comparison pages."
+      ]
+    },
+    {
+      "id": "gtm-product-launch",
+      "title": "90-Day Go-To-Market Plan & First 50/500 Customers",
+      "primaryPlaybook": "gtm-product-launch",
+      "roles": ["ceo", "cmo", "founder", "auto"],
+      "keywords": [
+        "go to market",
+        "gtm",
+        "ra mat",
+        "launch",
+        "khach hang dau tien",
+        "first 50",
+        "dinh vi",
+        "positioning",
+        "trien khai ban hang",
+        "ke hoach kinh doanh"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/gtm-product-launch.md"
+      ],
+      "engineRefs": [
+        "engines/gtm-cofounder/skills/01-strategy-and-roadmap/SKILL.md",
+        "engines/gtm-cofounder/skills/09-first-50-users/SKILL.md",
+        "engines/founder-gtm/skills/go-to-market/SKILL.md"
+      ],
+      "sibHubs": ["super-ui", "super-video", "super-visual"],
+      "executionSteps": [
+        "Lock Positioning Statement & select max 2 primary acquisition wedges",
+        "Map 14-day pre-launch -> Launch Week -> 90-day repeatable loop",
+        "Assign weekly target metrics + launch assets (landing page, demo video, outbound)"
+      ],
+      "rules": [
+        "Never scatter a new launch across 7 channels at once — dominate 1-2 wedges first.",
+        "Measure Time-to-First-Value alongside raw signups."
+      ]
+    },
+    {
+      "id": "product-strategy-roadmap",
+      "title": "Product Strategy, Discovery, Activation & Retention Design",
+      "primaryPlaybook": "gtm-product-launch",
+      "roles": ["cpo", "ceo", "auto"],
+      "keywords": [
+        "product manager",
+        "san pham",
+        "prd",
+        "roadmap",
+        "activation",
+        "onboarding",
+        "retention",
+        "giu chan khach",
+        "churn",
+        "discovery"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/gtm-product-launch.md"
+      ],
+      "engineRefs": [
+        "engines/product-manager-pro/skills/activation-design/SKILL.md",
+        "engines/alireza-c-suite/c-level/cpo-advisor/SKILL.md",
+        "engines/marketingskills/skills/churn-prevention/SKILL.md"
+      ],
+      "sibHubs": ["super-ui"],
+      "executionSteps": [
+        "Audit onboarding friction & define the 'Aha Moment' under 3 minutes",
+        "Prioritize roadmap bets strictly by retention/expansion lift vs. engineering cost",
+        "Wire D0/D3/D7 behavioral triggers & cancellation save flows"
+      ],
+      "rules": [
+        "Fix activation & D30 retention leaks before scaling paid top-of-funnel.",
+        "Validate PRDs against measurable customer behavior changes."
+      ]
+    },
+    {
+      "id": "b2b-sales-outbound-crm",
+      "title": "B2B Outbound Prospecting, Cold Email / LinkedIn / Zalo & CRM",
+      "primaryPlaybook": "b2b-sales-revenue-ops",
+      "roles": ["cro", "ceo", "auto"],
+      "keywords": [
+        "b2b",
+        "cold email",
+        "outreach",
+        "prospecting",
+        "tim khach hang",
+        "lead",
+        "sales",
+        "ban hang b2b",
+        "follow up",
+        "crm",
+        "revops"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/b2b-sales-revenue-ops.md"
+      ],
+      "engineRefs": [
+        "engines/ai-sales-team/skills/sales-icp/SKILL.md",
+        "engines/ai-sales-team/skills/sales-outreach/SKILL.md",
+        "engines/alireza-c-suite/business-growth/revenue-operations/SKILL.md"
+      ],
+      "sibHubs": ["super-crawl", "super-office"],
+      "executionSteps": [
+        "Define ICP buying committee + live trigger events",
+        "Write 5-touch value-first outbound sequence (Email + LinkedIn + Zalo B2B)",
+        "Configure CRM pipeline stages with clean exit criteria & SLAs"
+      ],
+      "rules": [
+        "Ban generic 'just checking in' follow-ups — every touch adds new proof or insight.",
+        "Personalize first line to a real trigger event on the prospect company."
+      ]
+    },
+    {
+      "id": "sales-discovery-closing",
+      "title": "Sales Discovery Calls (BANT/MEDDIC), Objections & Proposals",
+      "primaryPlaybook": "b2b-sales-revenue-ops",
+      "roles": ["cro", "founder", "auto"],
+      "keywords": [
+        "chot sale",
+        "closing",
+        "objection",
+        "xu ly tu choi",
+        "bao gia",
+        "proposal",
+        "meddic",
+        "bant",
+        "dam phan",
+        "negotiation",
+        "discovery call"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/b2b-sales-revenue-ops.md"
+      ],
+      "engineRefs": [
+        "engines/ai-sales-team/skills/sales-qualify/SKILL.md",
+        "engines/ai-sales-team/skills/sales-objections/SKILL.md",
+        "engines/ai-sales-team/skills/sales-proposal/SKILL.md"
+      ],
+      "sibHubs": ["super-office"],
+      "executionSteps": [
+        "Run BANT + MEDDIC discovery scorecard to quantify pain in VND/USD",
+        "Deploy crisp rebuttal matrix for top 5 price/timing/trust objections",
+        "Generate compliant B2B Proposal & Contract via super-office"
+      ],
+      "rules": [
+        "Never discount price without trading for concrete commitment (annual pay / scope / referral).",
+        "Always anchor proposal pricing against quantified cost of staying in status quo."
+      ]
+    },
+    {
+      "id": "growth-funnel-cro-audit",
+      "title": "Growth Marketing Strategy, Funnel Audit, CRO & A/B Tests",
+      "primaryPlaybook": "growth-marketing-funnel",
+      "roles": ["cmo", "ceo", "auto"],
+      "keywords": [
+        "marketing",
+        "chien luoc marketing",
+        "ke hoach marketing",
+        "growth",
+        "funnel",
+        "pheu",
+        "cro",
+        "conversion",
+        "chuyen doi",
+        "landing page",
+        "ab test"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/growth-marketing-funnel.md",
+        "companions/kpi-metrics-bible/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/marketingskills/skills/marketing-plan/SKILL.md",
+        "engines/marketingskills/skills/cro/SKILL.md",
+        "engines/ai-marketing-suite/skills/market-funnel/SKILL.md"
+      ],
+      "sibHubs": ["super-ui", "super-visual"],
+      "executionSteps": [
+        "Audit full AARRR funnel to pinpoint the biggest conversion leak",
+        "Rewrite above-the-fold headline, proof & CTA flow (prototype in super-ui)",
+        "Prioritize top 5 ICE-scored CRO & A/B experiments for next 30 days"
+      ],
+      "rules": [
+        "Fix leaky landing page & activation before raising paid acquisition spend.",
+        "Every test hypothesis must state metric, baseline, MDE, and sample size."
+      ]
+    },
+    {
+      "id": "paid-ads-performance",
+      "title": "Paid Ads (Meta, TikTok, Google), Ad Angles & ROAS Scaling",
+      "primaryPlaybook": "growth-marketing-funnel",
+      "roles": ["cmo", "social", "auto"],
+      "keywords": [
+        "chay quang cao",
+        "ads",
+        "facebook ads",
+        "tiktok ads",
+        "google ads",
+        "roas",
+        "cpc",
+        "cpm",
+        "ctr",
+        "creative",
+        "ngan sach quang cao"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/growth-marketing-funnel.md",
+        "companions/vn-market-playbook/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/marketingskills/skills/ad-creative/SKILL.md",
+        "engines/ai-marketing-suite/skills/market-ads/SKILL.md",
+        "engines/vn-business-marketing/vi/21-audit-ads-performance/SKILL.md"
+      ],
+      "sibHubs": ["super-visual", "super-edit"],
+      "executionSteps": [
+        "Build 4 distinct ad angles (Pain Proof, Demo Compare, Case Study, Direct Offer)",
+        "Set budget split (70% proven / 20% iteration / 10% wild tests) + MER/CPA kill rules",
+        "Produce static ads in super-visual and UGC video cuts in super-edit"
+      ],
+      "rules": [
+        "Creative hook rate & hold rate beat micro-targeting tricks on modern Meta/TikTok.",
+        "Always check Contribution MER alongside platform-reported ROAS."
+      ]
+    },
+    {
+      "id": "copywriting-email-lifecycle",
+      "title": "Direct-Response Copywriting, Sales Pages & Email Sequences",
+      "primaryPlaybook": "growth-marketing-funnel",
+      "roles": ["cmo", "auto"],
+      "keywords": [
+        "copywriting",
+        "viet content ban hang",
+        "viet bai pr",
+        "email marketing",
+        "email sequence",
+        "nurture",
+        "sales page",
+        "headline",
+        "cta"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/growth-marketing-funnel.md"
+      ],
+      "engineRefs": [
+        "engines/marketingskills/skills/copywriting/SKILL.md",
+        "engines/marketingskills/skills/emails/SKILL.md",
+        "engines/vn-business-marketing/vi/05-copy-quang-cao/SKILL.md"
+      ],
+      "sibHubs": ["super-ui"],
+      "executionSteps": [
+        "Extract customer voice-of-pain & objection language before drafting",
+        "Ship complete ready-to-paste copy (headline variants, body proof, CTA, P.S.)",
+        "Write triggered email/Zalo lifecycle sequence (Welcome, Proof, Objection, Close)"
+      ],
+      "rules": [
+        "Lead with specific measurable outcomes, zero vague buzzwords ('giải pháp tối ưu hàng đầu').",
+        "Every email has 1 clear job and 1 concrete CTA."
+      ]
+    },
+    {
+      "id": "seo-technical-geo-aeo",
+      "title": "Technical SEO Audit, Schema & AI Search (GEO/AEO) Optimization",
+      "primaryPlaybook": "seo-geo-content-machine",
+      "roles": ["seo", "cmo", "auto"],
+      "keywords": [
+        "seo",
+        "geo",
+        "aeo",
+        "ai search",
+        "technical seo",
+        "audit website",
+        "schema",
+        "backlink",
+        "google",
+        "ranking",
+        "tu khoa",
+        "llms.txt"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/seo-geo-content-machine.md"
+      ],
+      "engineRefs": [
+        "engines/claude-seo/skills/seo-audit/SKILL.md",
+        "engines/claude-seo/skills/seo-geo/SKILL.md",
+        "engines/marketingskills/skills/ai-seo/SKILL.md"
+      ],
+      "sibHubs": ["super-crawl", "super-ui"],
+      "executionSteps": [
+        "Crawl target domain & competitors via super-crawl map (/llms.txt + sitemap)",
+        "Prioritize crawl/index/CWV fixes + Answer-First 40-60w blocks for GEO citations",
+        "Build bottom-funnel comparison URLs + validated JSON-LD schema"
+      ],
+      "rules": [
+        "Capture high-intent BOFU comparison keywords before chasing empty TOFU traffic.",
+        "Validate schema syntax and prevent keyword cannibalization across pages."
+      ]
+    },
+    {
+      "id": "blog-editorial-content-seo",
+      "title": "Editorial Blog Engine, Topic Clusters & Answer-First Articles",
+      "primaryPlaybook": "seo-geo-content-machine",
+      "roles": ["seo", "cmo", "auto"],
+      "keywords": [
+        "blog",
+        "bai viet seo",
+        "topic cluster",
+        "viet blog",
+        "content strategy",
+        "editorial",
+        "outline",
+        "repurpose blog"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/seo-geo-content-machine.md"
+      ],
+      "engineRefs": [
+        "engines/claude-blog/skills/blog-strategy/SKILL.md",
+        "engines/claude-blog/skills/blog-write/SKILL.md",
+        "engines/claude-seo/skills/seo-cluster/SKILL.md"
+      ],
+      "sibHubs": ["super-crawl", "super-visual"],
+      "executionSteps": [
+        "Map Pillar + Spoke keyword architecture tied cleanly to product revenue pages",
+        "Write answer-first outline with verified stats, comparison tables & visual briefs",
+        "Cross-repurpose finished article into LinkedIn/Threads/Shorts assets"
+      ],
+      "rules": [
+        "Put direct answer under every H2 question for AI & featured-snippet extraction.",
+        "Ensure every informational post links naturally to an active conversion page."
+      ]
+    },
+    {
+      "id": "social-media-strategy-calendar",
+      "title": "30-Day Multi-Platform Social Media Strategy & Content Calendar",
+      "primaryPlaybook": "social-media-engine",
+      "roles": ["social", "cmo", "auto"],
+      "keywords": [
+        "social",
+        "social media",
+        "lich dang bai",
+        "content calendar",
+        "30 ngay",
+        "fanpage",
+        "kenh social",
+        "xay kenh",
+        "content pillars",
+        "truyen thong xa hoi"
+      ],
+      "templateRefs": [
+        "companions/ceo-os-playbooks/social-media-engine.md",
+        "companions/social-hook-calendar-kit/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/social-ai-team/skills/content-calendar/SKILL.md",
+        "engines/social-content-ops/skills/content-strategy-sms/SKILL.md",
+        "engines/vn-business-marketing/vi/01-lich-noi-dung/SKILL.md"
+      ],
+      "sibHubs": ["super-crawl", "super-visual", "super-edit"],
+      "executionSteps": [
+        "Audit 3-5 niche outlier accounts using super-crawl to validate winning formats",
+        "Deploy 4 content pillars across full 30-day calendar (hooks, formats, CTAs, owners)",
+        "Batch-produce carousels (super-visual) and Reels/TikToks (super-edit)"
+      ],
+      "rules": [
+        "Write actual Day 1..30 topics and hooks — never leave generic filler like 'Share a tip'.",
+        "Judge success on Saves, Shares & DM/Link clicks instead of raw reach."
+      ]
+    },
+    {
+      "id": "viral-hooks-captions-threads",
+      "title": "Viral Hooks, Carousels, TikTok/Reels Captions & Threads/X/LinkedIn",
+      "primaryPlaybook": "social-media-engine",
+      "roles": ["social", "cmo", "auto"],
+      "keywords": [
+        "hook",
+        "caption",
+        "carousel",
+        "threads",
+        "linkedin",
+        "twitter",
+        "x post",
+        "status facebook",
+        "viral",
+        "kich ban tiktok",
+        "reels script"
+      ],
+      "templateRefs": [
+        "companions/social-hook-calendar-kit/SKILL.md",
+        "companions/ceo-os-playbooks/social-media-engine.md"
+      ],
+      "engineRefs": [
+        "engines/social-content-ops/skills/hook-writer-sms/SKILL.md",
+        "engines/social-content-ops/skills/carousel-writer-sms/SKILL.md",
+        "engines/social-ai-team/skills/threads-writer/SKILL.md"
+      ],
+      "sibHubs": ["super-visual", "super-edit"],
+      "executionSteps": [
+        "Generate 10 high-tension hooks across Contrarian, Teardown & Proof archetypes",
+        "Draft platform-native copy (Threads punch, LinkedIn authority, TikTok 30s spoken script)",
+        "Pass carousel text to super-visual or video script to super-video/super-edit"
+      ],
+      "rules": [
+        "Cutthroat first sentence: hook must create curiosity gap or clear utility in <1.5s.",
+        "Adapt tone per platform — never copy-paste identical prose across LinkedIn and TikTok."
+      ]
+    },
+    {
+      "id": "social-intelligence-outliers",
+      "title": "Competitor Social Teardown, Outlier Posts & Comment Mining",
+      "primaryPlaybook": "social-media-engine",
+      "roles": ["social", "cmo", "auto"],
+      "keywords": [
+        "outlier",
+        "social research",
+        "ad library",
+        "comment mining",
+        "koc",
+        "kol",
+        "influencer",
+        "trend",
+        "social listening",
+        "boc tach kenh"
+      ],
+      "templateRefs": [
+        "companions/social-hook-calendar-kit/SKILL.md",
+        "companions/super-suite-orchestration/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/social-research/skills/outlier-post-finder/SKILL.md",
+        "engines/social-research/skills/comment-mining/SKILL.md",
+        "engines/social-research/skills/ad-library-teardown/SKILL.md"
+      ],
+      "sibHubs": ["super-crawl"],
+      "executionSteps": [
+        "Fetch target creator/brand posts & comment threads via super-crawl (zero-login)",
+        "Isolate top 10% outlier posts (>3x median engagement) and extract structural hooks",
+        "Turn mined buyer objections in comments directly into ad angles & content briefs"
+      ],
+      "rules": [
+        "Always inspect real pulled metrics/comments before declaring a trend.",
+        "Separate lucky celebrity anomalies from repeatable hook/format patterns."
+      ]
+    },
+    {
+      "id": "vn-sme-ecommerce-social",
+      "title": "Vietnam Market Execution: Zalo OA, TikTok Shop, Shopee & KOC Seeding",
+      "primaryPlaybook": "social-media-engine",
+      "roles": ["cmo", "social", "ceo", "auto"],
+      "keywords": [
+        "viet nam",
+        "zalo",
+        "zalo oa",
+        "zns",
+        "shopee",
+        "tiktok shop",
+        "ban hang online",
+        "seeding",
+        "koc",
+        "livestream ban hang",
+        "vn",
+        "tmdt"
+      ],
+      "templateRefs": [
+        "companions/vn-market-playbook/SKILL.md",
+        "companions/ceo-os-playbooks/social-media-engine.md"
+      ],
+      "engineRefs": [
+        "engines/vn-business-marketing/vi/00-ke-hoach-mkt/SKILL.md",
+        "engines/vn-business-marketing/vi/04-script-video/SKILL.md",
+        "engines/vn-business-marketing/vi/06-brief-ugc-egc/SKILL.md"
+      ],
+      "sibHubs": ["super-edit", "super-visual", "super-office"],
+      "executionSteps": [
+        "Build TikTok Shop / Shopee Video UGC + micro-KOC seeding brief (10-30 KOCs)",
+        "Wire Facebook Inbox + Zalo OA/ZNS post-purchase & VIP reorder flows",
+        "Cut UGC videos cleanly in super-edit (ecommerce-ugc-cut) & draft KOC contracts in super-office"
+      ],
+      "rules": [
+        "Keep TikTok Shop captions above MarginV=300 so product cart never hides text.",
+        "Always enforce genuine transparency & legal ad-claim hygiene via super-office."
+      ]
+    },
+    {
+      "id": "founder-personal-brand-youtube",
+      "title": "Founder Personal Branding, Thought Leadership & YouTube Engine",
+      "primaryPlaybook": "social-media-engine",
+      "roles": ["founder", "ceo", "social", "auto"],
+      "keywords": [
+        "personal brand",
+        "thuong hieu ca nhan",
+        "founder brand",
+        "thought leadership",
+        "youtube",
+        "xay thuong hieu",
+        "chuyen gia",
+        "ceos brand"
+      ],
+      "templateRefs": [
+        "companions/social-hook-calendar-kit/SKILL.md",
+        "companions/vn-market-playbook/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/vn-business-marketing/personal-branding/vi/23-personal-brand-strategy/SKILL.md",
+        "engines/gtm-cofounder/skills/14-founder-led-content/SKILL.md",
+        "engines/ceo-operating-os/ceo/content-repurpose/SKILL.md"
+      ],
+      "sibHubs": ["super-edit", "super-video", "super-visual"],
+      "executionSteps": [
+        "Define founder 3 signature stories, 4 authority pillars & distinct POV",
+        "Record 1 core talking-head/screen walkthrough/week -> edit via super-edit",
+        "Distribute 1->10 clips + Threads/LinkedIn notes that funnel straight to DM/demo"
+      ],
+      "rules": [
+        "Anchor founder authority in real scar tissue, decisions & numbers — never AI platitudes.",
+        "Track inbound qualified conversations/week generated by content."
+      ]
+    }
+  ]
+}
