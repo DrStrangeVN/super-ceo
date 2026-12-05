@@ -1,6 +1,6 @@
 ---
 name: deepline-gtm
-description: "GTM prospecting, enrichment, outreach, and workflows through Deepline. Providers: adyntel,affinity,ai_ark,akta,allegrow,amplemarket,apify,attention,attio,aviato,bettercontact,bigquery,bluesky,bounceban,brave,browserbase,builtwith,buyercaddy,cbinsights,clay,clickhouse,close,cloudflare,contactout,contextdev,crunchbase,crustdata-v3,customer_db,databricks,dataforseo,datagma,dealroom,deepline_ip_to_company,deepline_native,deeplineagent,deepseek,discolike,dnb,edges,emailbison,emailguard,enformion,enigma,exa,findymail,firecrawl,fireflies,firmable,forager,fullenrich,fundable,generic_http,getleads,gong,google_ads_audiences,google_workspace,govfiles,grain,hackernews,harvestapi,heyreach,hubspot,hunter,icypeas,instantly,intercom,ipqs,kaspr,kernel,kickbox,leadmagic,lemlist,limadata,linkedin_ads_audiences,luma,lusha,meerapi,meta_audiences,millionverifier,nooks,notion,openmart,opensosdata,openwebninja,outreach,parallel,particle,peopledatalabs,pitchbook,podscan,polymarket,postgres,predictleads,prospeo,quickenrich,rapidapi,…."
+description: "GTM prospecting, enrichment, outreach, and workflows through Deepline. Providers: adyntel,affinity,ai_ark,akta,allegrow,amplemarket,apify,attention,attio,aviato,bettercontact,bigquery,bluesky,bounceban,brave,browserbase,builtwith,buyercaddy,cbinsights,clarify,clay,clickhouse,close,cloudflare,contactout,contextdev,crunchbase,crustdata-v3,customer_db,databricks,dataforseo,datagma,dealroom,deepline_ip_to_company,deepline_native,deeplineagent,deepseek,discolike,dnb,edges,emailbison,emailguard,enformion,enigma,exa,findymail,firecrawl,fireflies,firmable,forager,fullenrich,fundable,generic_http,getleads,gong,google_ads_audiences,google_workspace,govfiles,grain,hackernews,harvestapi,heyreach,hubspot,hunter,icypeas,instantly,intercom,ipqs,kaspr,kernel,kickbox,leadmagic,lemlist,limadata,linkedin_ads_audiences,luma,lusha,meerapi,meta_audiences,millionverifier,nooks,notion,openmart,opensosdata,openwebninja,outreach,parallel,particle,peopledatalabs,pitchbook,podscan,polymarket,postgres,predictleads,prospeo,quickenrich,…."
 ---
 
 # Deepline GTM
@@ -51,6 +51,7 @@ Reply in this shape and nothing else:
 
 - **<Outcome, key count in bold>.**
 - <What is missing, as counts by reason, e.g. "1 not found, 1 unconfirmed".>
+- **[Open the view](<view url>)** · <who can open it> (only when you made or refreshed a view)
 - **[View the run in your browser](<runUrl>)** · [Get the CSV](<path>)
 - Spend: <N> Deepline credits.
 
@@ -74,7 +75,11 @@ Reply in this shape and nothing else:
    Save files you link in the user's working directory, never a temp
    directory such as `/tmp`, which gets cleaned up. With several runs, say
    what each did: "View the email lookup run in your browser." Link only files
-   and pages that exist.
+   and pages that exist. When you created, reused or refreshed a view, its
+   link comes first, above the run link: the `url` that `deepline views
+   create` or `views get` printed, copied exactly, never one you build from
+   the id. Say who can open it. A share link's URL prints only once: give it
+   to the user in full, labelled as the link to send.
 4. Table: the rows the user asked for (a labeled sample if large), their inputs
    and the outputs they asked for, short cells. When results differ in
    confidence, add a Status column (validated, unconfirmed, not found).
@@ -111,7 +116,10 @@ Then choose what to run:
 - **Play:** TypeScript that expresses GTM work as code. It combines tools with
   custom logic and processes batches. Deepline handles provider rate limits and
   retries, persists progress and results, and supports recovery after failures.
-- **A tool or prebuilt Play covers the task:** use it directly.
+- **A tool or prebuilt Play covers the task:** use it directly. A prebuilt usually
+  gets you most of the way, not all of it. Spot-check a few rows it filled.
+  When it falls short of the goal, extend it rather than start over: adapt its
+  Play as a template, or search and experiment for the rows it missed.
 - **Prefer sources that return evidence** for each answer, such as a source URL
   or a verified status, over lists without it. Report unverified results, such
   as catch-all emails, apart from verified ones.
@@ -149,6 +157,15 @@ Then choose what to run:
 - **Large inputs or memory-heavy Plays:** read the Runtime section of
   `deepline plays --help --verbose` before choosing a sandbox size.
 - **A Play or run was supplied:** use it. Do not rediscover or replace it.
+- **Sharing or recurring reporting:** make a **view**, following
+  [Views](recipes/build-view.md), when results go to anyone else (a
+  teammate, a manager, a client, anyone outside the user's Deepline org) or
+  the user wants a report or dashboard they will open again or keep current.
+  A view is a fixed URL that shows what a Play returns and keeps every run.
+  Do not share a local HTML file, a screenshot or a third-party page.
+- **A one-off look for the user:** answer in chat, a CSV, or your own
+  artifacts or canvas. Do not make a view. If the result might be shared
+  later, offer a view in **Next:** instead of creating one.
 
 ### Play diagrams people can inspect
 
@@ -210,6 +227,7 @@ diagram, but its runs record no per-step values; it is not recommended.
 Open one when the task matches:
 [outreach copy](writing-outreach.md),
 [account org chart](recipes/account-orgchart.md),
+[views: share results and recurring reports](recipes/build-view.md),
 [build TAM](recipes/build-tam.md),
 [Clay conversion](recipes/clay-to-deepline.md),
 [developer signals](recipes/developer-signals.md),
@@ -355,6 +373,12 @@ idempotency key when a send must happen once. Failed, empty and unfinished answe
 never reused. Resuming a run always returns its own finished calls. Results
 show `freshness.source`, `resultAgeMs` and `completedAt`. Details:
 `deepline plays --help`.
+
+A **view** is for sharing a Play's results and for recurring reports: a
+fixed URL on `views.deepline.com` that the Play generates, so it is as stable
+as an artifact and as current as a dashboard. Schedule the Play and the view
+refreshes itself. Share it with the team, the org, signed share links for
+people outside the org, or the public. Follow [Views](recipes/build-view.md).
 
 A **monitor** is a trigger that reports a change the user cares about: a
 contact changes jobs, a company posts a job, a company raises funding, etc.
