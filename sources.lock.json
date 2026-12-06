@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:46:18.373Z",
+  "updatedAt": "2026-12-06T07:57:09.130Z",
   "engines": {
     "affiliate-growth": {
       "type": "git",
@@ -318,7 +318,7 @@
       "repo": "https://github.com/DrStrangeVN/super-crawl.git",
       "branch": "main",
       "role": "Zero-login social research, competitor teardown & trend mining across 26 platforms",
-      "sha": "942425d41888ddefd1d5f13ff1d06b77e47460ca"
+      "sha": "88bf64fc0ad0f59b6acbdb90e48f542b286bde7c"
     },
     "twenty-crm": {
       "repo": "https://github.com/twentyhq/twenty.git",
