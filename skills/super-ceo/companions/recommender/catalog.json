@@ -340,7 +340,14 @@
         "phan tich doi thu",
         "battlecard",
         "market scan",
-        "swot"
+        "swot",
+        "nang cap",
+        "upgrade",
+        "cai thien app",
+        "feature gap",
+        "tinh nang doi thu",
+        "len doi",
+        "bo sung tinh nang"
       ],
       "templateRefs": [
         "companions/ceo-os-playbooks/gtm-product-launch.md",
