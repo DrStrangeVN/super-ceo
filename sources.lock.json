@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T16:03:00.608Z",
+  "updatedAt": "2026-12-07T01:31:17.467Z",
   "engines": {
     "affiliate-growth": {
       "type": "git",
@@ -158,8 +158,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "4f258fe4d30deeacc8eeeb9627a20f9a1a9292c5",
-      "commitDate": "2026-12-06T01:32:02Z",
+      "sha": "a82eda9f7985de80217649a6cdb993109f76943d",
+      "commitDate": "2026-12-06T22:19:05Z",
       "fileCount": 371
     },
     "guerrilla-growth": {
@@ -178,9 +178,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "7f27586ad939437a79600c5643278073cdbc089d",
-      "commitDate": "2026-12-04T16:34:54-08:00",
-      "fileCount": 463
+      "sha": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "commitDate": "2026-12-06T13:58:05-08:00",
+      "fileCount": 467
     },
     "product-manager-pro": {
       "type": "git",
@@ -188,8 +188,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
-      "commitDate": "2026-11-13T10:18:23-05:00",
+      "sha": "c91f68abad52a89abffbb2e59b60a7c58e578a85",
+      "commitDate": "2026-12-06T14:14:58-05:00",
       "fileCount": 299
     },
     "social-ai-team": {
@@ -258,7 +258,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "No-code growth & operations workflow automation engine",
-      "sha": "8b166d979083363085f9ff5f3de2b7e2a7b968c4"
+      "sha": "10528d3f76155da5449692507530f7068f584556"
     },
     "cal-com": {
       "repo": "https://github.com/calcom/cal.com.git",
@@ -288,13 +288,13 @@
       "repo": "https://github.com/metabase/metabase.git",
       "branch": "master",
       "role": "Executive BI KPI dashboards, cohort retention & revenue reporting",
-      "sha": "4b43c82401b94f3678c82246322af309d71e2b0d"
+      "sha": "48cabf967838a5a0128e18ee9fc92a0072b6483c"
     },
     "n8n": {
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Lead enrichment, CRM sync, Slack/Zalo alerts & marketing automation workflows",
-      "sha": "a6dfac0049baf88b8835ea2a9fa961eb3fcb49aa"
+      "sha": "7d19caa815144a9d7eed592883af69095ffc4c32"
     },
     "plausible": {
       "repo": "https://github.com/plausible/analytics.git",
@@ -306,7 +306,7 @@
       "repo": "https://github.com/PostHog/posthog.git",
       "branch": "master",
       "role": "Product analytics, AARRR funnels, A/B experimentation & session replay",
-      "sha": "b14441eb719e263d73543bed5da02cd592fb1b50"
+      "sha": "606825187d80450ca8d8cb96cd4ee8699a9b5aad"
     },
     "postiz-app": {
       "repo": "https://github.com/gitroomhq/postiz-app.git",
@@ -324,7 +324,7 @@
       "repo": "https://github.com/twentyhq/twenty.git",
       "branch": "main",
       "role": "Open-source CRM & B2B pipeline architecture",
-      "sha": "095a1a897746ea87bed164e9bb413918dc011d8f"
+      "sha": "2fd7160d29a4ed222de90049267fe3a8220e0dd8"
     }
   }
 }
