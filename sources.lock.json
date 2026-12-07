@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T01:31:17.467Z",
+  "updatedAt": "2026-12-07T20:24:03.449Z",
   "engines": {
     "affiliate-growth": {
       "type": "git",
@@ -148,8 +148,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f19ce3e052a261f12f1f1604062d809231b26608",
-      "commitDate": "2026-11-30T19:27:23Z",
+      "sha": "0d24ac69f8055053c8ef7dc6a9a0097295b7aea6",
+      "commitDate": "2026-12-07T19:52:30Z",
       "fileCount": 21
     },
     "gtm-engineering": {
@@ -158,8 +158,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "a82eda9f7985de80217649a6cdb993109f76943d",
-      "commitDate": "2026-12-06T22:19:05Z",
+      "sha": "05964cc0d39eb9ce7f9aafa443b9635e45134352",
+      "commitDate": "2026-12-07T04:38:47Z",
       "fileCount": 371
     },
     "guerrilla-growth": {
@@ -188,8 +188,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "c91f68abad52a89abffbb2e59b60a7c58e578a85",
-      "commitDate": "2026-12-06T14:14:58-05:00",
+      "sha": "837706eb44961c80c651652d7fe6c06dfd10a78c",
+      "commitDate": "2026-12-07T06:21:20-05:00",
       "fileCount": 299
     },
     "social-ai-team": {
@@ -258,7 +258,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "No-code growth & operations workflow automation engine",
-      "sha": "10528d3f76155da5449692507530f7068f584556"
+      "sha": "280d865be2cd095f9795ba1759b3a45dee7975ee"
     },
     "cal-com": {
       "repo": "https://github.com/calcom/cal.com.git",
@@ -270,7 +270,7 @@
       "repo": "https://github.com/chatwoot/chatwoot.git",
       "branch": "develop",
       "role": "Omnichannel customer support, live chat & CRM inbox",
-      "sha": "c9204f1e8481c1b4268f26751048e1e8c897b675"
+      "sha": "ca93631bf900c7e4be831e238e5de16648ad09a8"
     },
     "listmonk": {
       "repo": "https://github.com/knadh/listmonk.git",
@@ -288,31 +288,31 @@
       "repo": "https://github.com/metabase/metabase.git",
       "branch": "master",
       "role": "Executive BI KPI dashboards, cohort retention & revenue reporting",
-      "sha": "48cabf967838a5a0128e18ee9fc92a0072b6483c"
+      "sha": "a357fa52f745fd65803cb620f2906dee03454923"
     },
     "n8n": {
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Lead enrichment, CRM sync, Slack/Zalo alerts & marketing automation workflows",
-      "sha": "7d19caa815144a9d7eed592883af69095ffc4c32"
+      "sha": "317af5e30e32326f317ae58022e70a0fea4dda97"
     },
     "plausible": {
       "repo": "https://github.com/plausible/analytics.git",
       "branch": "master",
       "role": "Privacy-first web attribution, UTM tracking & conversion analytics",
-      "sha": "53c6ce3c476ad5816f1579106b27df4307680ee9"
+      "sha": "1d89d51b198864eac194dc4b178714c1e59b569f"
     },
     "posthog": {
       "repo": "https://github.com/PostHog/posthog.git",
       "branch": "master",
       "role": "Product analytics, AARRR funnels, A/B experimentation & session replay",
-      "sha": "606825187d80450ca8d8cb96cd4ee8699a9b5aad"
+      "sha": "9f1ab78f13ab7a83982a49164db4615312b3ad83"
     },
     "postiz-app": {
       "repo": "https://github.com/gitroomhq/postiz-app.git",
       "branch": "main",
       "role": "Open-source social media scheduling, calendar & multi-channel publishing OS",
-      "sha": "2677210924a425ea58821df6ef12d30580715e5e"
+      "sha": "615718205ed973e28e1465fa5e866725db024cee"
     },
     "super-crawl": {
       "repo": "https://github.com/DrStrangeVN/super-crawl.git",
@@ -324,7 +324,7 @@
       "repo": "https://github.com/twentyhq/twenty.git",
       "branch": "main",
       "role": "Open-source CRM & B2B pipeline architecture",
-      "sha": "2fd7160d29a4ed222de90049267fe3a8220e0dd8"
+      "sha": "dde7ff0f3317b002adcfeb03dd23950b5f12a336"
     }
   }
 }
