@@ -51,6 +51,7 @@ One executive & growth command center covering **CEO Governance**, **Validation 
 ## Cross-Hub Execution Chains (`super-*`)
 
 Read `companions/super-suite-orchestration/SKILL.md`:
+- `super-research` → deep niche discovery, idea stress-testing (Kill Switch), VoC mining, 30-day trend radar & citation-verified proposal dossiers
 - `super-crawl` → live outlier posts, comments, competitor sitemaps & ad research
 - `super-office` → formula-driven Excel P&L, VN B2B/KOC contracts & Keynote Pitch Decks
 - `super-visual` → static ad heroes, PDP banners, App Store screenshots & carousels

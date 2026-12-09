@@ -64,9 +64,9 @@
       "repo": "https://github.com/emotixco/claude-skills-founder.git",
       "branch": "main",
       "license": "MIT",
-      "sparsePaths": ["skills"],
+      "sparsePaths": ["plugin/skills"],
       "copies": [
-        { "from": "skills", "to": "skills" }
+        { "from": "plugin/skills", "to": "skills" }
       ],
       "generateIndex": true,
       "entrySkill": "INDEX.md"
