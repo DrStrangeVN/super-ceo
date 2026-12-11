@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T23:41:16.338Z",
+  "updatedAt": "2026-12-11T01:31:19.128Z",
   "engines": {
     "affiliate-growth": {
       "type": "git",
@@ -178,8 +178,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2c919ba4149ebeb96e0093b4c52bde75afd4c8b1",
-      "commitDate": "2026-12-10T14:48:09-08:00",
+      "sha": "10af8a545c8c282143c77c60f43f74f29f040d88",
+      "commitDate": "2026-12-10T17:25:16-08:00",
       "fileCount": 472
     },
     "product-manager-pro": {
@@ -188,8 +188,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "d90780bbca5971e51dbf971acfee942e23550f1f",
-      "commitDate": "2026-12-10T18:37:35-05:00",
+      "sha": "222e27f4101d38146583874a92720593679dd809",
+      "commitDate": "2026-12-10T19:14:51-05:00",
       "fileCount": 313
     },
     "social-ai-team": {
@@ -288,7 +288,7 @@
       "repo": "https://github.com/metabase/metabase.git",
       "branch": "master",
       "role": "Executive BI KPI dashboards, cohort retention & revenue reporting",
-      "sha": "9c48b5888cccac4017fdcb73bedce0b0905e0d10"
+      "sha": "ebc34b3b0cf99ca2ae84d57eb7ed5b41124e7c5f"
     },
     "n8n": {
       "repo": "https://github.com/n8n-io/n8n.git",
@@ -312,7 +312,7 @@
       "repo": "https://github.com/gitroomhq/postiz-app.git",
       "branch": "main",
       "role": "Open-source social media scheduling, calendar & multi-channel publishing OS",
-      "sha": "bb972ea59a00db1e1790fd765632b594a322f637"
+      "sha": "2174aebd2a17663f7617c6e84d481e81a67130d0"
     },
     "super-crawl": {
       "repo": "https://github.com/DrStrangeVN/super-crawl.git",
@@ -324,7 +324,7 @@
       "repo": "https://github.com/twentyhq/twenty.git",
       "branch": "main",
       "role": "Open-source CRM & B2B pipeline architecture",
-      "sha": "d1f6b301bb015044c7518b142e27f39f70b4d73b"
+      "sha": "71ee3d1104eb11021622dee6552bbfdd3e001aba"
     }
   }
 }
