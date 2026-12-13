@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T22:51:04.991Z",
+  "updatedAt": "2026-12-13T22:27:56.676Z",
   "engines": {
     "affiliate-growth": {
       "type": "git",
@@ -108,9 +108,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "b209a0976b2bf5b1363c537c2505a53c2680316f",
-      "commitDate": "2026-12-01T04:24:55+02:00",
-      "fileCount": 175
+      "sha": "ab9fe9f15fc835683e1b22cb78ffa6547cfe6bf6",
+      "commitDate": "2026-12-13T14:50:56Z",
+      "fileCount": 177
     },
     "ecom-visual-copy": {
       "type": "git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "No-code growth & operations workflow automation engine",
-      "sha": "33e195969a6b7176762880d9706a4a51d302a4d0"
+      "sha": "dc9d3ac92621d5f13d6388a5e2ede7d976af1366"
     },
     "cal-com": {
       "repo": "https://github.com/calcom/cal.com.git",
@@ -288,13 +288,13 @@
       "repo": "https://github.com/metabase/metabase.git",
       "branch": "master",
       "role": "Executive BI KPI dashboards, cohort retention & revenue reporting",
-      "sha": "94ab3cde66ad79d3b88c544d2b00b8b0dc77ed8b"
+      "sha": "fff87583179f0c628ad317a611a0012c72f5b6b2"
     },
     "n8n": {
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Lead enrichment, CRM sync, Slack/Zalo alerts & marketing automation workflows",
-      "sha": "306b2f2e34db7363bac9cd46dbd5599dddd9a949"
+      "sha": "cdce6304b4de6474d70f0e5e7e6b081c219a33ca"
     },
     "plausible": {
       "repo": "https://github.com/plausible/analytics.git",
@@ -312,7 +312,7 @@
       "repo": "https://github.com/gitroomhq/postiz-app.git",
       "branch": "main",
       "role": "Open-source social media scheduling, calendar & multi-channel publishing OS",
-      "sha": "9e77f126677cbd5cb103d6a006382fcc11a373f2"
+      "sha": "3319799348ea81808d7f9bcc83519ddf5095914c"
     },
     "super-crawl": {
       "repo": "https://github.com/DrStrangeVN/super-crawl.git",
@@ -324,7 +324,7 @@
       "repo": "https://github.com/twentyhq/twenty.git",
       "branch": "main",
       "role": "Open-source CRM & B2B pipeline architecture",
-      "sha": "9eaf59b93b770d999bfb4e65e68791ef22ac349f"
+      "sha": "34452cb2eff0b64f87d38f7d562b55c24e6e1536"
     }
   }
 }
