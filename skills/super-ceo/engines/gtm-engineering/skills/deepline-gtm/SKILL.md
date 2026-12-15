@@ -1,6 +1,6 @@
 ---
 name: deepline-gtm
-description: "GTM prospecting, enrichment, outreach, and workflows through Deepline. Providers: adyntel,affinity,ai_ark,akta,allegrow,amplemarket,apify,attention,attio,aviato,bettercontact,bigquery,bluesky,bounceban,brave,browserbase,builtwith,buyercaddy,cbinsights,clarify,clay,clickhouse,close,cloudflare,contactout,contextdev,crunchbase,crustdata-v3,customer_db,databricks,dataforseo,datagma,dealroom,deepline_ip_to_company,deepline_native,deeplineagent,deepseek,discolike,dnb,edges,emailbison,emailguard,enformion,enigma,exa,findymail,firecrawl,fireflies,firmable,forager,fullenrich,fundable,generic_http,getleads,gong,goody,google_ads_audiences,google_workspace,govfiles,grain,hackernews,harvestapi,heyreach,hubspot,hunter,icypeas,instantly,intercom,ipqs,kaspr,kernel,kickbox,leadmagic,lemlist,limadata,linkedin_ads_audiences,luma,lusha,meerapi,meta_audiences,millionverifier,nooks,notion,openmart,opensosdata,openwebninja,outreach,parallel,particle,peopledatalabs,pitchbook,podscan,polymarket,postgres,predictleads,prospeo,…."
+description: "GTM prospecting, enrichment, outreach, and workflows through Deepline. Providers: activecampaign,adx,adyntel,affinity,agentmail,ai_ark,airtable,akta,allegrow,amplemarket,apify,apivoid,attention,attio,autobound,aviato,beauhurst,bettercontact,bigquery,bitly,bluesky,bombora,bounceban,brandfetch,brave,breakcold,brightdata,browserbase,builtwith,buska,buyercaddy,bytemine,calendly,canva,captions,catchallverifier,cbinsights,clarify,clay,clearbit,clearoutphone,clickhouse,close,cloudflare,coda,company_url_finder,companyenrich,contactlevel,contactout,contextdev,coresignal,crunchbase,crustdata-v3,customer_db,customer_io,customer_io_track,databricks,dataforseo,datagma,dealroom,deepl,deepline_ip_to_company,deepline_native,deeplineagent,deepseek,delivr,directus,discolike,dnb,dropcontact,edges,elevenlabs,emailable,emailbison,emailchaser,emailguard,enformion,enigma,enrichley,enrow,exa,explorium,fetchin,findymail,firecrawl,fireflies,firmable,forager,foreplay,fullenrich,fullstory,fundable,g2,generic_http,getleads,gong,goody,…."
 ---
 
 # Deepline GTM
@@ -309,8 +309,10 @@ not explain a miss: read the affected rows, then their receipts.
 ## 4. Scope and spend
 
 1. **Determine scope.** A bounded request ("these 5 contacts", "everyone in
-   this CSV") authorizes that scope. For an open-ended request, agree rows and
-   budget before paid work. Planning and inspection authorize no spend.
+   this CSV", "our top 20 customers") authorizes that scope, and a spend limit
+   you work under authorizes paid work within it. For an open-ended request
+   with no limit, agree rows and budget before paid work. Planning and
+   inspection authorize no spend.
 2. **Calibrate requirements.** When the result depends on a choice the user
    has not made, show the evidence and one recommendation, and ask once.
    Otherwise state the assumption and proceed.
