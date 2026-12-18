@@ -48,9 +48,14 @@ inputs, side effects, and connection requirements.
 When search returns a relevant doc, read it with `deepline describe <doc id>`
 before you start: docs have steps you haven't thought of or may miss.
 
-## Final message: read before you reply
+## Hand off a finished data deliverable
 
-Reply in this shape and nothing else:
+A cost estimate or vendor comparison with nothing run has no run, view or CSV
+to report. Follow [Estimate costs](recipes/estimate-costs.md).
+
+When someone asks you to produce records, a view, or a file, use the parts of
+this handoff that help them use it. For an existing result, answer in the
+team's voice.
 
 ```markdown
 ## Deepline Results
@@ -89,8 +94,7 @@ Reply in this shape and nothing else:
 4. Table: the rows the user asked for (a labeled sample if large), their inputs
    and the outputs they asked for, short cells. When results differ in
    confidence, add a Status column (validated, unconfirmed, not found).
-5. Next: the most useful continuation. For repeatable work, offer to run it on
-   Deepline on a schedule.
+5. Include a next step only when it moves the requested work forward.
 6. This is your last message: stop any background watchers before you send it.
 
 ## 1. Choose what to run
@@ -254,6 +258,7 @@ Open one when the task matches:
 [views: share results and recurring reports](recipes/build-view.md),
 [build TAM](recipes/build-tam.md),
 [Clay conversion](recipes/clay-to-deepline.md),
+[cost estimates and vendor comparisons](recipes/estimate-costs.md),
 [developer signals](recipes/developer-signals.md),
 [monitors](recipes/deepline-monitors.md),
 [qualified titles](recipes/find-qualified-titles.md),
@@ -327,7 +332,11 @@ not explain a miss: read the affected rows, then their receipts.
    has not made, show the evidence and one recommendation, and ask once.
    Otherwise state the assumption and proceed.
 3. **Estimate cost** from the described price and observed spend. Label
-   extrapolations. A monthly cap or an estimate is not a per-run limit.
+   extrapolations. A monthly cap or an estimate is not a per-run limit. For
+   anything beyond one priced call (a volume, a budget, a plan, another
+   vendor's price), price it with the Numbers steps in
+   [Estimate costs](recipes/estimate-costs.md). Its answer format and
+   no-paid-runs rule apply only when the request is an estimate alone.
 4. **Test first** when the run covers more than 10 rows or an estimated
    \$0.50: run a small representative sample inside the approved scope and
    check identity, coverage, shape and cost. Stop for a decision on wrong
