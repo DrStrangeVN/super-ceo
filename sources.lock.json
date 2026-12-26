@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:26:09.473Z",
+  "updatedAt": "2026-12-26T13:54:16.303Z",
   "engines": {
     "affiliate-growth": {
       "type": "git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "No-code growth & operations workflow automation engine",
-      "sha": "e5751c35f1acc9f7e0a2a5c0a4dd951575e962a6"
+      "sha": "ccaf937f4de7df90c29236a94c752e3b6d30e9b6"
     },
     "cal-com": {
       "repo": "https://github.com/calcom/cal.com.git",
@@ -270,13 +270,13 @@
       "repo": "https://github.com/chatwoot/chatwoot.git",
       "branch": "develop",
       "role": "Omnichannel customer support, live chat & CRM inbox",
-      "sha": "179d2b0f5a7b98a8b01fe938377041a55ff463cb"
+      "sha": "611e861c3cd3b48824a7a69c2e626432bf05899d"
     },
     "listmonk": {
       "repo": "https://github.com/knadh/listmonk.git",
       "branch": "master",
       "role": "High-throughput self-hosted newsletter & lifecycle email campaign manager",
-      "sha": "41ada938d582373bf9234847a8d04cfea19bfb36"
+      "sha": "154a9a1c4aa48b6ac29e99a37049e2e0cab50cc1"
     },
     "mautic": {
       "repo": "https://github.com/mautic/mautic.git",
@@ -288,13 +288,13 @@
       "repo": "https://github.com/metabase/metabase.git",
       "branch": "master",
       "role": "Executive BI KPI dashboards, cohort retention & revenue reporting",
-      "sha": "590306f79da5f1ae6813918bc5239958ee3abca0"
+      "sha": "8c4079576356df284b5e385f0e3a748e17a1dabc"
     },
     "n8n": {
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Lead enrichment, CRM sync, Slack/Zalo alerts & marketing automation workflows",
-      "sha": "016154a4823ee08fdef1b15645a889ef2ee80a74"
+      "sha": "f1bb81283907261135d1b7568f76969d8d6e9fa6"
     },
     "plausible": {
       "repo": "https://github.com/plausible/analytics.git",
@@ -312,7 +312,7 @@
       "repo": "https://github.com/gitroomhq/postiz-app.git",
       "branch": "main",
       "role": "Open-source social media scheduling, calendar & multi-channel publishing OS",
-      "sha": "326cae9e8efc97794a8d75a42301b92425e0de50"
+      "sha": "aaa3f5566e93981aeb57de89ee4e128dd694e443"
     },
     "super-crawl": {
       "repo": "https://github.com/DrStrangeVN/super-crawl.git",
@@ -324,7 +324,7 @@
       "repo": "https://github.com/twentyhq/twenty.git",
       "branch": "main",
       "role": "Open-source CRM & B2B pipeline architecture",
-      "sha": "e479d8cd45aaaedac709aa7331f6a05dd2174926"
+      "sha": "1c5b8aebc25416f5490cfecfd816f5ef48e8a400"
     }
   }
 }
