@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T13:54:16.303Z",
+  "updatedAt": "2026-12-27T14:07:55.214Z",
   "engines": {
     "affiliate-growth": {
       "type": "git",
@@ -158,8 +158,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "35aae8817315b02c01ef34d8ff9e86b854cef253",
-      "commitDate": "2026-12-25T03:53:07Z",
+      "sha": "e4d6bfc00a308ec58f876b60c9b1493ebd39f40c",
+      "commitDate": "2026-12-27T07:49:45Z",
       "fileCount": 235
     },
     "guerrilla-growth": {
@@ -258,7 +258,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "No-code growth & operations workflow automation engine",
-      "sha": "ccaf937f4de7df90c29236a94c752e3b6d30e9b6"
+      "sha": "6d66539240cb86756dea00a7691928526e4c911b"
     },
     "cal-com": {
       "repo": "https://github.com/calcom/cal.com.git",
@@ -276,7 +276,7 @@
       "repo": "https://github.com/knadh/listmonk.git",
       "branch": "master",
       "role": "High-throughput self-hosted newsletter & lifecycle email campaign manager",
-      "sha": "154a9a1c4aa48b6ac29e99a37049e2e0cab50cc1"
+      "sha": "09235d43331704aaa913bbbd892bd5e49b5d39fc"
     },
     "mautic": {
       "repo": "https://github.com/mautic/mautic.git",
@@ -288,13 +288,13 @@
       "repo": "https://github.com/metabase/metabase.git",
       "branch": "master",
       "role": "Executive BI KPI dashboards, cohort retention & revenue reporting",
-      "sha": "8c4079576356df284b5e385f0e3a748e17a1dabc"
+      "sha": "a0bb685ad95abd8a472b9ef70ec4c081575f0c61"
     },
     "n8n": {
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Lead enrichment, CRM sync, Slack/Zalo alerts & marketing automation workflows",
-      "sha": "f1bb81283907261135d1b7568f76969d8d6e9fa6"
+      "sha": "e6850bf6a3625196c41cc3d57029926d280a8b18"
     },
     "plausible": {
       "repo": "https://github.com/plausible/analytics.git",
@@ -324,7 +324,7 @@
       "repo": "https://github.com/twentyhq/twenty.git",
       "branch": "main",
       "role": "Open-source CRM & B2B pipeline architecture",
-      "sha": "1c5b8aebc25416f5490cfecfd816f5ef48e8a400"
+      "sha": "2adf83354eaf4a6c243b8d85e534ad3c309f540e"
     }
   }
 }
