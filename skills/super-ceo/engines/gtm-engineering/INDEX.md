@@ -6,7 +6,7 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `build-tam` | [skills/build-tam/SKILL.md](skills/build-tam/SKILL.md) | Build a Total Addressable Market list: size the audience, source companies from ICP filters, then find contacts at those companies at scale. |
+| `build-tam` | [skills/build-tam/SKILL.md](skills/build-tam/SKILL.md) | Size any company's TAM on an interactive page that talks to the chat: big number, an Include-only / Exclude filter funnel, and segments the user edits in place. Then the user swipes left or right on real example accounts |
 | `build-view` | [skills/build-view/SKILL.md](skills/build-view/SKILL.md) | Share results or keep a recurring report through a view: a fixed URL on views.deepline.com that shows what a Play returns, with every run kept as a version. Use when results go to other people, inside or outside the org, |
 | `clay-to-deepline` | [skills/clay-to-deepline/SKILL.md](skills/clay-to-deepline/SKILL.md) | Migrate a customer’s tables and workflows to Deepline from a CSV, shared template, screenshots or pasted column settings. Draft Plays and identify missing logic before running anything. |
 | `deepline-ads-audiences` | [skills/deepline-ads-audiences/SKILL.md](skills/deepline-ads-audiences/SKILL.md) | Use this skill when building, enriching, auditing, or uploading B2B paid ads audiences to Google Customer Match, Meta/Facebook Custom Audiences, LinkedIn Matched Audiences, Reddit Ads customer lists, or X (Twitter) Ads c |
