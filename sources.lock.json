@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:59:20.148Z",
+  "updatedAt": "2027-01-01T15:29:34.549Z",
   "engines": {
     "affiliate-growth": {
       "type": "git",
@@ -98,8 +98,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "c513e548d083446c50807536ca6bdf907c127ce1",
-      "commitDate": "2026-12-15T15:30:40+02:00",
+      "sha": "99759d02cb72880c7ef5f08e6deb81cdd0f55747",
+      "commitDate": "2027-01-01T13:35:14+02:00",
       "fileCount": 167
     },
     "claude-seo": {
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "63e1a5905c709e2149f0143d6c29b67892baa140",
-      "commitDate": "2026-12-24T13:20:16+02:00",
+      "sha": "16d479239eaa83f1e2da6a2c8ad088f673c7a280",
+      "commitDate": "2027-01-01T13:35:10+02:00",
       "fileCount": 177
     },
     "ecom-visual-copy": {
@@ -158,9 +158,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "97a9d4ec97ca40efb4f3015e1b2ed0f84f16b709",
-      "commitDate": "2026-12-30T03:05:36Z",
-      "fileCount": 266
+      "sha": "5091df9a52976847fb3ad2ec89d434db6a54743f",
+      "commitDate": "2026-12-31T19:49:48Z",
+      "fileCount": 272
     },
     "guerrilla-growth": {
       "type": "git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "No-code growth & operations workflow automation engine",
-      "sha": "d5a483092dd1402ba0061dbeea5e8d753b325a86"
+      "sha": "8fc319b517e57ca716d3a937f434454d2c5b00cc"
     },
     "cal-com": {
       "repo": "https://github.com/calcom/cal.com.git",
@@ -276,7 +276,7 @@
       "repo": "https://github.com/knadh/listmonk.git",
       "branch": "master",
       "role": "High-throughput self-hosted newsletter & lifecycle email campaign manager",
-      "sha": "f1ab9b37b57adadedaabbf54ce4ed78e716ca8a1"
+      "sha": "78932780f138a046de2ec185710ee477904b035b"
     },
     "mautic": {
       "repo": "https://github.com/mautic/mautic.git",
@@ -288,19 +288,19 @@
       "repo": "https://github.com/metabase/metabase.git",
       "branch": "master",
       "role": "Executive BI KPI dashboards, cohort retention & revenue reporting",
-      "sha": "3d25c1440972484e4ad816f00ab0db76e657f871"
+      "sha": "a483dd9f0af0820a32989d1b7f4284a13d8c3e4a"
     },
     "n8n": {
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Lead enrichment, CRM sync, Slack/Zalo alerts & marketing automation workflows",
-      "sha": "d6c603ddc25d3bcb34419432f4e49626a1413dec"
+      "sha": "0003f074c22c93e623b9bd878a79fb66fc39e0e3"
     },
     "plausible": {
       "repo": "https://github.com/plausible/analytics.git",
       "branch": "master",
       "role": "Privacy-first web attribution, UTM tracking & conversion analytics",
-      "sha": "d2cbb96831eb09c7cb9cc1a94316aa45fe10fbfe"
+      "sha": "943acc2bc50240f556fffb1ae43a9810898b456e"
     },
     "posthog": {
       "repo": "https://github.com/PostHog/posthog.git",
@@ -312,7 +312,7 @@
       "repo": "https://github.com/gitroomhq/postiz-app.git",
       "branch": "main",
       "role": "Open-source social media scheduling, calendar & multi-channel publishing OS",
-      "sha": "10d4b58f65dfe38ba63451c91d7bec32aea6a9cf"
+      "sha": "f151345932751706e961ba712e6477d0e7c77c86"
     },
     "super-crawl": {
       "repo": "https://github.com/DrStrangeVN/super-crawl.git",
@@ -324,7 +324,7 @@
       "repo": "https://github.com/twentyhq/twenty.git",
       "branch": "main",
       "role": "Open-source CRM & B2B pipeline architecture",
-      "sha": "3e90096c23986e6dae2b03d35d6099d03e816cec"
+      "sha": "f687f7d552879312f30c3efa6158910fdb397548"
     }
   }
 }
